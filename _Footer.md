@@ -1,0 +1,1 @@
+This wiki was made for _RetroFW_ usage and tools. If we missed something or if you have a question/suggestion, please send us a message in our **Discord** server [here](https://discord.gg/CX67MCH).
