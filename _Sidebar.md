@@ -8,3 +8,6 @@
 * GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
+
+**Themes**
+* [[Fontixel]]
