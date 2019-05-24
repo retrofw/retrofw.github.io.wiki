@@ -2,7 +2,7 @@
 
 This tutorial will help you install custom palettes for the **GamBatte** emulator. You can download [here](https://www.dropbox.com/s/vxkl8n6658tnkq6/2TMAU5_Custom_Palettes_for_Gambatte.zip?dl=0).
 
-![image](https://i.imgur.com/Y2OXdO8.png)
+![gambatte-palletes](https://user-images.githubusercontent.com/16083854/58358038-30547880-7e4b-11e9-8e00-0b8f4daf6114.png)
 
 **Notes**
 1. _OhBoy_ and _GamBatte_ palettes arent interchangeable. You need the palettes for the correct emulator.
