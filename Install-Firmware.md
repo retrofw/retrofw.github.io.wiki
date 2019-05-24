@@ -8,7 +8,7 @@ Before start we recommend you to extract every additional external disk on your 
 ![retrofw-setup-1b](https://user-images.githubusercontent.com/16083854/58357738-fa62c480-7e49-11e9-81f4-ed9daea15691.png)
 
 ## 2) Install RetroFW
-You need first download the lastest firmware _(.zip package)_ [(here)](https://github.com/retrofw/firmware/releases/download/1.2/RetroFW_v1.2.zip). Next extract these contents in any folder _(like the downloads folder)_ and open it. Inside open the file **RetroGame_X.bat** _(where **X** is your console version, for example **LDK** is **2.1_B**). It will open and close instantly, just few lines appears, don't worry.
+You need first download the lastest firmware _(.zip package)_ from [here](https://github.com/retrofw/firmware/releases). Next extract these contents in any folder _(like the downloads folder)_ and open it. Inside open the file **RetroGame_X.bat** _(where **X** is your console version, for example **LDK** is **2.1_B**). It will open and close instantly, just few lines appears, don't worry.
 
 ![retrofw-setup-2a](https://user-images.githubusercontent.com/16083854/58357739-fa62c480-7e49-11e9-9491-31e5c6d5bf82.jpg)
 ![retrofw-setup-2b](https://user-images.githubusercontent.com/16083854/58357740-fa62c480-7e49-11e9-9dab-8c247c62356a.png)
