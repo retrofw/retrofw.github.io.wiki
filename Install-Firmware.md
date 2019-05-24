@@ -1,4 +1,4 @@
-This is how to install the custom firmware **RetroFW** on **LDK**:
+This is how to install the custom firmware **RetroFW** on **RS-97** or **LDK**:
 
 ## 1) Prepare your SD card
 
