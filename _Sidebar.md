@@ -8,6 +8,8 @@
 * GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
+* PlayStation
+  * [[PSX4All]]
 
 **Themes**
 * [[Fontixel]]
