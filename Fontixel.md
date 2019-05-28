@@ -8,3 +8,5 @@ Some of the handhelds this will work on include:
 - Bittboy V2
 
 You can download the Skin Pack [here](https://drive.google.com/uc?export=download&id=1_nT7720IFBvYyFpDqjb9KNOfXK-qjkhd)
+
+To install simply copy the files in the same order as the **.zip** contents.
