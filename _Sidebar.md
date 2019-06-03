@@ -5,6 +5,10 @@
 * [[Bug Reporting]]
 
 **Emulators**
+* Arcade
+ * [[FBA A320]]
+ * [[FBA GCW0]]
+ * [[MAME]]
 * GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
