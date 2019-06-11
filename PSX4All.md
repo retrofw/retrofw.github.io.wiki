@@ -206,7 +206,9 @@ Star Ocean: Second Story|
 Star Wars: Dark Forces |Slowdown may be from original game
 Street Fighter EX2 |Cycle 300
 Threads of Fate |Cycle 300 (yeah I couldn't believe it either)
+Wipeout| 60-50 fps with Cycle at 300 and frameskip turned off
 Wipeout 3|
+Wipeout XL|
 
 ## Fair 
 
@@ -265,7 +267,6 @@ Treasures of the Deep|
 Vanguard Bandits|
 Vigilante 8: 2nd Offensive|
 Warpath: Jurassic Park |runs well, but has random stuttering and sound issues
-Wipeout XL|
 X-Men Mutant Academy 2|
 
 ## Poor
@@ -324,3 +325,5 @@ Parappa the Rapper | Unplayable due to speed issues affecting rhythm
 RC De Go | Crashes immediately
 Robotron X | Stuck at loading screen
 Vanark: Astro Trooper | Pressing "Start" seems to crash the game. Otherwise this would be in "Very Good"
+
+You can visit the original list [here](https://docs.google.com/document/d/1rvSpWLVAjpu-ieY41yXe6u5pa6cMn-vPAWyxD989GjM/edit)
