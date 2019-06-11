@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Install Firmware]]
 * [[Install Emulators and Apps]]
-* [[Bug Reporting]]
+* [Bug Reporting](https://github.com/retrofw/firmware/issues)
 
 **Emulators**
 * Arcade
