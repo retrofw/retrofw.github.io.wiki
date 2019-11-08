@@ -1,4 +1,4 @@
-This is how to install the custom firmware **RetroFW** on **RS-97** or **LDK**:
+These instructions will help you install the **RetroFW** custom firmware on a JZ4760 device like the **RS-97**, **LDK**, or **RG-300**.
 
 ## 1. Download the firmware
 
