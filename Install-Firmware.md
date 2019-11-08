@@ -1,19 +1,25 @@
 This is how to install the custom firmware **RetroFW** on **RS-97** or **LDK**:
 
-## 1) Prepare your SD card
+## 1. Download the firmware
 
-Before start we recommend you to extract every additional external disk on your pc. Next download **SD card formatter** [(here)](https://www.sdcard.org/downloads/formatter) to format your SD card. When launch the program it may appear the 3 partitions related with the sd card, just left selected the first one that appears and just choose **quick format** and click on **Format** button. _(Volume label is not required)_
+Visit the [release page](https://github.com/retrofw/firmware/releases) to obtain the latest RetroFW download. Extract the ZIP file to a convenient location.
 
-![retrofw-setup-1a](https://user-images.githubusercontent.com/16083854/58357737-f9ca2e00-7e49-11e9-9a66-a79925ebe984.jpg)
-![retrofw-setup-1b](https://user-images.githubusercontent.com/16083854/58357738-fa62c480-7e49-11e9-81f4-ed9daea15691.png)
+## 2. Prepare for your device
 
-## 2) Prepare the RetroFW
-You need first download the lastest firmware from [here](https://github.com/retrofw/firmware/releases) _(.zip package)_. Next extract these contents in any folder _(like the downloads folder)_ and open it. Inside open the file **RetroGame_X.bat** _(where **X** is your console version, for example **LDK** is **2.1_B**)_. It will open and close instantly, just few lines appears, don't worry.
+Inside the `RetroFW` folder is a number of `.bat` files. Identify the the correct file for your system. e.g. **RetroGame_X.bat** where **X** is your console version. RS-97 consoles use the board revision printed on the motherboard. LDK systems are identified by the form factor of the system. RG-300 units are identified by whether the screen is bright or dim.
 
 ![retrofw-setup-2a](https://user-images.githubusercontent.com/16083854/58357739-fa62c480-7e49-11e9-9491-31e5c6d5bf82.jpg)
 ![retrofw-setup-2b](https://user-images.githubusercontent.com/16083854/58357740-fa62c480-7e49-11e9-9dab-8c247c62356a.png)
 
-## 3) Write Image on SD Card
+### Windows
+
+Double click the correct batch file name from Windows Explorer. Don't worry if the window appears and disappears suddenly. The file will run very quickly. 
+
+### Linux/Mac
+
+Open a command-line terminal and type `sh <batch file name>.bat` for the console you've identified.
+
+## 3. Write the Image to your SD Card
 Finally you need to write the software in the SD, you can download **Win32DiskImager** [here](https://sourceforge.net/projects/win32diskimager). Next open the program and search/select the **RetroFW.img** image file _(remember to select the SD card device letter too)_ and press **Write**.
 **Note**: The SD card will get extracted/inserted, if the system ask you to format it just cancel.
 
