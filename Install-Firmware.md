@@ -20,10 +20,14 @@ Double click the correct batch file name from Windows Explorer. Don't worry if t
 Open a command-line terminal and type `sh <batch file name>.bat` for the console you've identified.
 
 ## 3. Write the Image to your SD Card
-Finally you need to write the software in the SD, you can download **Win32DiskImager** [here](https://sourceforge.net/projects/win32diskimager). Next open the program and search/select the **RetroFW.img** image file _(remember to select the SD card device letter too)_ and press **Write**.
-**Note**: The SD card will get extracted/inserted, if the system ask you to format it just cancel.
+
+Finally you need to write the software in the SD, you can download [Win32DiskImager](https://sourceforge.net/projects/win32diskimager) if you are on Windows. [Etcher](https://www.balena.io/etcher/) is recommended if you are on Mac or Linux. 
+
+Open the program and search/select the **RetroFW.img** image file. Select the drive letter for your SD card and press **Write**.
 
 ![retrofw-setup-3a](https://user-images.githubusercontent.com/16083854/58357741-fa62c480-7e49-11e9-852d-f3b617c41ae6.png)
+
+After the write is complete, your OS may prompt you to format the card. This is because it does not recognize the data on the card. Just click "Cancel" and remove the card from your SD Card reader.
 
 ## 4) Finish Setup
 
