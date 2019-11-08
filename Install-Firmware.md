@@ -26,8 +26,10 @@ Finally you need to write the software in the SD, you can download **Win32DiskIm
 ![retrofw-setup-3a](https://user-images.githubusercontent.com/16083854/58357741-fa62c480-7e49-11e9-852d-f3b617c41ae6.png)
 
 ## 4) Finish Setup
-Thats it, now plug the SD card on your console, the first boot on **LDK** will take more time due is expanding the SD memory _(it will says current size 632 mb)_, next after reboot it will show the real size and it will be ready to use.
+
+Plug the SD card into your console's **internal** SD reader. The first boot will attempt to expand the filesystem to use all the space on the card. This may take a few minutes. The expanded size will be shown on the next and your system will be ready to use.
 
 ![retrofw-setup-4](https://user-images.githubusercontent.com/16083854/58357742-fa62c480-7e49-11e9-8203-0f5ecfddbac3.jpg)
 
-Now you can download emulators and apps [here](https://github.com/retrofw/firmware#Resources) or take a look on how to install them [here](https://github.com/retrofw/firmware/wiki/Install-Emulators-and-Apps).
+Download emulators and apps [here](https://github.com/retrofw/firmware#Resources) 
+Instructions for installing software is [here](https://github.com/retrofw/firmware/wiki/Install-Emulators-and-Apps).
