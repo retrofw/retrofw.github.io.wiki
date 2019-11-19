@@ -3,6 +3,7 @@
 * [[Install Firmware]]
 * [[Install Emulators and Apps]]
 * [Bug Reporting](https://github.com/retrofw/firmware/issues)
+* [[Making Games]]
 
 **Emulators**
 * Arcade
@@ -17,3 +18,6 @@
 
 **Themes**
 * [[Fontixel]]
+
+**Modding**
+* [[LDK Screen Upgrade]]
