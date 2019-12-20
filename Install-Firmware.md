@@ -24,7 +24,6 @@ Make sure you download the appropriate release for your device. Here's a chart t
 | LDK (Square)                | Type 2B            |
 
 ![retrofw-setup-2a](https://user-images.githubusercontent.com/16083854/58357739-fa62c480-7e49-11e9-9491-31e5c6d5bf82.jpg)
-![retrofw-setup-2b](https://user-images.githubusercontent.com/16083854/58357740-fa62c480-7e49-11e9-9dab-8c247c62356a.png)
 
 ## 2. Write the Image to your SD Card
 
