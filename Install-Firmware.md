@@ -36,7 +36,7 @@ Open the program and search/select the **RetroFW.img** image file. Select the dr
 
 After the write is complete, your OS may prompt you to format the card. This is because it does not recognize the data on the card. Just click "Cancel" and remove the card from your SD Card reader.
 
-## 4) Finish Setup
+## 3. Finish Setup
 
 Plug the SD card into your console's **internal** SD reader. The first boot will attempt to expand the filesystem to use all the space on the card. This may take a few minutes. The expanded size will be shown on the next and your system will be ready to use.
 
