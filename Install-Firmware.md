@@ -14,8 +14,8 @@ Make sure you download the appropriate release for your device. Here's a chart t
 | RS-97 v2.1             | Type 2A or Type 2B |
 | RS-97 v3.0             | Type 3B            |
 | RS-97 Plus (60Hz)      | Type 3B            |
-| RG-300 (Bright screen)      | Type 2B |
-| RG-300 (Dim screen)         | Type 3B |
+| RG-300 (Bright screen)      | Type 3B |
+| RG-300 (Dim screen)         | Type 2B |
 | RG-300 IPS                  | Type 5B            |
 | RS-97 Plus Anniversary      | Type 5B            |
 | RS-97 Plus IPS              | Type 5B            |
