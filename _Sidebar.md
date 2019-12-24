@@ -4,6 +4,7 @@
 * [[Install Emulators and Apps]]
 * [Bug Reporting](https://github.com/retrofw/firmware/issues)
 * [[Making Games]]
+* [[USB Networking]]
 
 **Emulators**
 * Arcade
