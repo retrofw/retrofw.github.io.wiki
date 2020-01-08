@@ -41,7 +41,6 @@ Plug the SD card into your console's **internal** SD reader. The first boot will
 
 ![retrofw-setup-4](https://user-images.githubusercontent.com/16083854/58357742-fa62c480-7e49-11e9-8203-0f5ecfddbac3.jpg)
 
---
+## Emulators and apps
 
-* Download apps and emulators [here](https://github.com/retrofw/firmware#Resources)
-* Instructions for installing software is [here](https://github.com/retrofw/firmware/wiki/Install-Emulators-and-Apps).
+Check the [[Emulators and Apps]] list in our wiki
