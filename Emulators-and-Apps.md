@@ -62,7 +62,7 @@ Download | System | Dev / Port by
 [colem](https://github.com/pingflood/colem/releases/latest/download/colem.opk) | ColecoVision | [@pingflood](https://github.com/pingflood) 
 [dingux-2600](https://github.com/pingflood/dingux-2600/releases/latest/download/dingux-2600.opk) | Atari 2600 | [@pingflood](https://github.com/pingflood) 
 [dingux-atari](https://github.com/pingflood/dingux-atari/releases/latest/download/dingux-atari.opk) | Atari 800 | [@pingflood](https://github.com/pingflood) 
-[dingux-cap32](https://github.com/pingflood/dingux-cap32/releases/download/latest/dingux-cap32.ipk) | Amstrad CPC | [@pingflood](https://github.com/pingflood) 
+[dingux-cap32](https://github.com/pingflood/dingux-cap32/releases/latest/download/dingux-cap32.opk) | Amstrad CPC | [@pingflood](https://github.com/pingflood) 
 [dingux-msx](https://github.com/pingflood/dingux-msx/releases/download/latest/dingux-msx.ipk) | MSX | [@pingflood](https://github.com/pingflood) 
 [dosbox](https://github.com/retrofw/dosbox/releases/download/latest/dosbox.ipk) | DOSBox - MS-DOS Emulator | [@jbanes](https://github.com/jbanes) 
 [fba-a320](https://github.com/pingflood/fba-a320/releases/latest/download/fba-a320.opk) | FB Alpha - Arcade and Console - A320 version | [@pingflood](https://github.com/pingflood) 
