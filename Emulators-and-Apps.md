@@ -114,7 +114,7 @@ Download | Title | Dev / Port by
 [jinyoung](https://github.com/guangmingwan/rs97-jy/releases) | Jin Yong Legend (Chinese game) | [@guangmingwan](https://github.com/guangmingwan/rs97-jy) 
 [just4qix](https://github.com/retrofw/just4qix/releases/download/latest/just4qix.ipk) | Just4Qix | [@pingflood](https://github.com/retrofw/just4qix)
 [kof](https://github.com/retrofw/bennugd/releases/download/kof/kof.ipk) | KOF Flames Of Courage | [@steward-fu](https://github.com/retrofw/bennugd) 
-[liero](https://github.com/pingflood/liero/releases/download/latest/liero.ipk) | Liero | [@pingflood](https://github.com/pingflood/liero) 
+[liero](https://github.com/pingflood/liero/releases/latest/download/liero.opk) | Liero | [@pingflood](https://github.com/pingflood/liero) 
 [meritous](https://github.com/retrofw/meritous/releases/download/latest/meritous.ipk) | Meritous | [@pingflood](https://github.com/retrofw/meritous) 
 [Midnight Wild](http://crait.net/download.php?file=MidnightWildLDK.zip) | Midnight Wild | [@crait](http://crait.net/) 
 [mrdrillux](https://github.com/retrofw/mrdrillux/releases/download/latest/mrdrillux.ipk) | Mr Drillux | [@jbanes](https://github.com/jbanes) 
