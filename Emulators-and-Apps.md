@@ -106,6 +106,7 @@ Download | Title | Dev / Port by
 [czdoom](https://github.com/scooterpsu/czdoom/releases/download/latest/czdoom.ipk) | CZDoom | [@scooterpsu](https://github.com/scooterpsu/czdoom) 
 [DevilutionX](https://github.com/glebm/devilutionX/releases/download/0.5.0.300/devilutionx-retrofw.ipk) | DevilutionX (Diablo 1) | [@glebm](https://github.com/glebm/devilutionX/) 
 [eduke32](https://github.com/retrofw/eduke32/releases/download/latest/eduke32.ipk) | Eduke32 (Duke Nukem 3D) | [@pingflood](https://github.com/retrofw/eduke32) 
+[fheroes2](https://github.com/retrofw/fheroes2/releases/latest/download/fheroes2.opk) | FHeroes2 (Free Heroes 2 Engine) | [@pingflood](https://github.com/retrofw/fheroes2)
 [ganbare](https://github.com/retrofw/Ganbare-Natsuki-San/releases/download/latest/ganbare.ipk) | Ganbare-Natsukisan | [@gameblabla](https://github.com/gameblabla) 
 [hcl](https://github.com/retrofw/hydracastlelabyrinth/releases/download/latest/hcl.ipk) | Hydra Castle Labyrinth | [@pingflood](https://github.com/retrofw/hydracastlelabyrinth) 
 [hocoslamfy](https://github.com/scooterpsu/hocoslamfy/releases/download/latest/hocoslamfy.opk) | Hocoslamfy | [@scooterpsu](https://github.com/scooterpsu/hocoslamfy) 
