@@ -11,7 +11,7 @@
   * [[FBA A320]]
   * [[FBA GCW0]]
   * [[GnGeo]]
-  * [[MAME]]
+  * [[MAME4ALL]]
 * GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
