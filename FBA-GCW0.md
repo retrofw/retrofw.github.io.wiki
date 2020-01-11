@@ -1,6 +1,3 @@
-Uses  romset.
-
-
 Final Burn Alpha SDL for the RetroFW v2.0
 ----
 
