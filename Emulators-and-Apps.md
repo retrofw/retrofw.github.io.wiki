@@ -96,7 +96,7 @@ Download | System | Dev / Port by
 Download | Title | Dev / Port by
 :------:|:------|:------:
 [abbaye](https://github.com/retrofw/abbaye/releases/download/latest/abbaye.ipk) | l'Abbaye des Morts | [@gameblabla](https://github.com/gameblabla) 
-[apricots](https://github.com/retrofw/apricots/releases/download/latest/apricots.ipk) | <details><summary>Apricots</summary>![apricots](https://user-images.githubusercontent.com/348516/58485561-ace0a300-813a-11e9-97f5-3e6b3a2b86a8.png)</details> | [@pingflood](https://github.com/retrofw/apricots) 
+[apricots](https://github.com/retrofw/apricots/releases/latest/download/apricots.opk) | <details><summary>Apricots</summary>![apricots](https://user-images.githubusercontent.com/348516/58485561-ace0a300-813a-11e9-97f5-3e6b3a2b86a8.png)</details> | [@pingflood](https://github.com/retrofw/apricots) 
 [arkanoid](https://github.com/retrofw/arkanoid/releases/download/latest/arkanoid.ipk) | Arkanoid | [@pingflood](https://github.com/retrofw/arkanoid) 
 [blockout2](https://github.com/pingflood/blockout2/releases/download/latest/blockout2.ipk) | <details><summary>BlockOut 2</summary>![blockout2](https://user-images.githubusercontent.com/348516/58579992-885ff600-8222-11e9-9f45-3d75f29039fd.png)</details> | [@pingflood](https://github.com/pingflood/blockout2)
 [cannonball](https://github.com/retrofw/cannonball/releases/download/latest/cannonball.ipk) | The Enhanced OutRun Engine | [@gameblabla](https://github.com/gameblabla) 
