@@ -36,8 +36,8 @@ The following list is a curated catalog of **OPK** and **IPK** _(Install Package
 
 Download | Description | Dev / Port by
 :------:|:------|:------:
-[GMenuNX](https://github.com/pingflood/gmenunx/releases/download/latest/gmenunx.ipk) | SDL frontend and launcher | [@pingflood](https://github.com/pingflood)
-[PyMenu](https://github.com/JackD83/PyMenu/releases/latest) | Python frontend and launcher | [@JackD83](https://github.com/JackD83)
+[GMenuNX](https://github.com/pingflood/gmenunx/releases/download/latest/gmenunx.ipk) | SDL frontend and launcher | [@pingflood](https://github.com/pingflood/gmenunx)
+[PyMenu](https://github.com/JackD83/PyMenu/releases/latest) | Python frontend and launcher | [@JackD83](https://github.com/JackD83/PyMenu)
 [Commander](https://github.com/retrofw/dinguxcommander/releases/download/latest/commander.ipk) | File manager | [@jbanes](https://github.com/jbanes) 
 [Glutexto](https://github.com/retrofw/glutexto/releases/download/latest/glutexto.ipk) | Text editor | [@jbanes](https://github.com/jbanes) 
 [gnash](https://github.com/retrofw/gnash/releases/download/latest/gnash.ipk) | Gnash | [@gameblabla](https://github.com/gameblabla) 
@@ -48,26 +48,26 @@ Download | Description | Dev / Port by
 
 Download | Description | Dev / Port by
 :------:|:------|:------:
-[BattLog](https://github.com/pingflood/battlog/releases/latest/download/battlog.opk) | <details><summary>Log battery discharge profile</summary>![battlog](https://user-images.githubusercontent.com/348516/54378382-f3f3e780-4665-11e9-91d4-45d640d18893.png) | [@pingflood](https://github.com/pingflood)
-[IO Tester](https://github.com/pingflood/iotester/releases/download/initial/iotester.ipk) | Input/output tester for the RetroGame | [@pingflood](https://github.com/pingflood)
-[PixMassage](https://github.com/pingflood/pixmassage/releases/latest/download/pixmassage.opk) | Try to fix LCD stuck pixel | [@pingflood](https://github.com/pingflood)
-[GPmark](https://github.com/pingflood/gpmark/releases/download/latest/gpmark.ipk) | Graphics benchmark | [@pingflood](https://github.com/pingflood)
-[Midi Enabler](https://github.com/scooterpsu/midi-enabler/releases/download/latest/midi-enabler.ipk) | Midi Enabler | [@scooterpsu](https://github.com/scooterpsu/midi-enabler)
+[BattLog](https://github.com/pingflood/battlog/releases/latest/download/battlog.opk) | <details><summary>Log battery discharge profile</summary>![battlog](https://user-images.githubusercontent.com/348516/54378382-f3f3e780-4665-11e9-91d4-45d640d18893.png) | [@pingflood](https://github.com/pingflood/battlog)
+[IO Tester](https://github.com/pingflood/iotester/releases/download/initial/iotester.ipk) | Input/output tester for the RetroGame | [@pingflood](https://github.com/pingflood/iotester)
+[PixMassage](https://github.com/pingflood/pixmassage/releases/latest/download/pixmassage.opk) | Try to fix LCD stuck pixel | [@pingflood](https://github.com/pingflood/pixmassage)
+[GPmark](https://github.com/pingflood/gpmark/releases/download/latest/gpmark.ipk) | Graphics benchmark | [@pingflood](https://github.com/pingflood/gpmark)
+[Midi Enabler](https://github.com/scooterpsu/midi-enabler/releases/download/latest/midi-enabler.ipk) | Midi Enabler for RetroFW v1.2 | [@scooterpsu](https://github.com/scooterpsu/midi-enabler)
 [Terminal](https://ozgur.kazancci.com/jutleys/10-RG-300/IPK%20Files/apps/st-sdl-terminal.ipk) | Command-line terminal application | |
 
 ### Emulators
 
 Download | System | Dev / Port by
 :------:|:------|:------:
-[colem](https://github.com/pingflood/colem/releases/latest/download/colem.opk) | ColecoVision | [@pingflood](https://github.com/pingflood) 
-[dingux-2600](https://github.com/pingflood/dingux-2600/releases/latest/download/dingux-2600.opk) | Atari 2600 | [@pingflood](https://github.com/pingflood) 
-[dingux-atari](https://github.com/pingflood/dingux-atari/releases/latest/download/dingux-atari.opk) | Atari 800 | [@pingflood](https://github.com/pingflood) 
-[dingux-cap32](https://github.com/pingflood/dingux-cap32/releases/latest/download/dingux-cap32.opk) | Amstrad CPC | [@pingflood](https://github.com/pingflood) 
-[dingux-msx](https://github.com/pingflood/dingux-msx/releases/latest/download/dingux-msx.opk) | MSX | [@pingflood](https://github.com/pingflood) 
+[colem](https://github.com/pingflood/colem/releases/latest/download/colem.opk) | ColecoVision | [@pingflood](https://github.com/pingflood/colem) 
+[dingux-2600](https://github.com/pingflood/dingux-2600/releases/latest/download/dingux-2600.opk) | Atari 2600 | [@pingflood](https://github.com/pingflood/dingux-2600) 
+[dingux-atari](https://github.com/pingflood/dingux-atari/releases/latest/download/dingux-atari.opk) | Atari 800 | [@pingflood](https://github.com/pingflood/dingux-atari) 
+[dingux-cap32](https://github.com/pingflood/dingux-cap32/releases/latest/download/dingux-cap32.opk) | Amstrad CPC | [@pingflood](https://github.com/pingflood/dingux-cap32) 
+[dingux-msx](https://github.com/pingflood/dingux-msx/releases/latest/download/dingux-msx.opk) | MSX | [@pingflood](https://github.com/pingflood/dingux-msx) 
 [dosbox](https://github.com/retrofw/dosbox/releases/download/latest/dosbox.ipk) | DOSBox - MS-DOS Emulator | [@jbanes](https://github.com/jbanes) 
-[fba-a320](https://github.com/pingflood/fba-a320/releases/latest/download/fba-a320.opk) | FB Alpha - Arcade and Console - A320 version | [@pingflood](https://github.com/pingflood) 
-[fbasdl](https://github.com/pingflood/fba-sdl/releases/download/latest/fbasdl.ipk) | FB Alpha - Arcade and Console - GCW0 version | [@pingflood](https://github.com/pingflood)
-[fceux](https://github.com/pingflood/fceux/releases/latest/download/fceux.opk) | NES | [@pingflood](https://github.com/pingflood) 
+[fba-a320](https://github.com/pingflood/fba-a320/releases/latest/download/fba-a320.opk) | FB Alpha - Arcade and Console - A320 version | [@pingflood](https://github.com/pingflood/fba-a320) 
+[fbasdl](https://github.com/pingflood/fba-sdl/releases/download/latest/fbasdl.ipk) | FB Alpha - Arcade and Console - GCW0 version | [@pingflood](https://github.com/pingflood/fba-sdl)
+[fceux](https://github.com/pingflood/fceux/releases/latest/download/fceux.opk) | NES | [@pingflood](https://github.com/pingflood/fceux) 
 [gngeo](https://github.com/jbanes/gngeo/releases/latest) | NeoGeo | [@jbanes](https://github.com/jbanes/gngeo) 
 [gpsp](https://github.com/pingflood/gpsp/releases/download/latest/gpsp.ipk) | Game Boy Advance | [@pingflood](https://github.com/pingflood/gpsp) 
 [gambatte](https://github.com/bardeci/dot-matrix-simulator/releases/latest) | Game Boy / Game Boy Color | [@hi-ban](https://github.com/bardeci/dot-matrix-simulator) 
@@ -76,9 +76,9 @@ Download | System | Dev / Port by
 [mame4all](https://gitlab.com/bopbopbopbop/mame4all-rs97/tags/) | MAME / Arcade | [@bopbopbopbop](https://gitlab.com/bopbopbopbop/mame4all-rs97) 
 [openbor](https://github.com/retromsx/retrofw_ipks/releases/latest/download/openbor.ipk) | Open BOR | [@retromsx](https://github.com/retromsx) 
 [oswan](https://github.com/retrofw/oswan/releases/download/latest/oswan.ipk) | WonderSwan | [@gameblabla](https://github.com/gameblabla) 
-[pcsx4all](https://github.com/pingflood/pcsx4all/releases/latest/download/pcsx4all.opk) | Playstation (PSOne) | [@pingflood](https://github.com/pingflood/) 
-[picodrive](https://github.com/pingflood/picodrive/releases/download/latest/picodrive.ipk) | Mega Drive / Sega CD / Master System / Game Gear | [@pingflood](https://github.com/pingflood/picodriv) 
-[pocketsnes](https://github.com/pingflood/pocketsnes/releases/latest/download/pocketsnes.opk) | Super NES | [@pingflood](https://github.com/pingflood/PocketSNES) 
+[pcsx4all](https://github.com/pingflood/pcsx4all/releases/latest/download/pcsx4all.opk) | Playstation (PSOne) | [@pingflood](https://github.com/pingflood/pcsx4all) 
+[picodrive](https://github.com/pingflood/picodrive/releases/download/latest/picodrive.ipk) | Mega Drive / Sega CD / Master System / Game Gear | [@pingflood](https://github.com/pingflood/picodrive) 
+[pocketsnes](https://github.com/pingflood/pocketsnes/releases/latest/download/pocketsnes.opk) | Super NES | [@pingflood](https://github.com/pingflood/pocketsnes) 
 [pokemini](https://github.com/pingflood/pokemini/releases/download/latest/pokemini.ipk) | PokéMini | [@pingflood](https://github.com/pingflood/pokemini) 
 [prosystem-od](https://github.com/pingflood/prosystem-od/releases/prosystem-od/download/prosystem-od.opk) | Atari 7800 | [@pingflood](https://github.com/pingflood/prosystem-od) 
 [race-od](https://github.com/pingflood/race-od/releases/latest/download/race-od.opk) | Neo Geo Pocket | [@pingflood](https://github.com/pingflood/race-od) 
@@ -89,7 +89,7 @@ Download | System | Dev / Port by
 [temper](https://github.com/retrofw/temper/releases/download/latest/temper.ipk) | PC-Engine | [@gameblabla](https://github.com/gameblabla) 
 [uae4all](https://github.com/retrofw/uae4all/releases/download/latest/uae4all.ipk) | Amiga | [@pingflood](https://github.com/retrofw/uae4all) 
 [vice](https://github.com/retrofw/vice/releases/download/latest/vice.ipk) | Commodore 64 | [@gameblabla](https://github.com/gameblabla) 
-[potator](https://github.com/turtleletortue/potator/releases/download/1.1-0/potator.ipk) | Watara Supervision | [@turtleletortue](https://github.com/turtleletortue)
+[potator](https://github.com/turtleletortue/potator/releases/latest/download/potator.ipk) | Watara Supervision | [@turtleletortue](https://github.com/turtleletortue/potator)
 
 ### Ports
 
@@ -124,14 +124,14 @@ Download | Title | Dev / Port by
 [profanation](https://github.com/retrofw/profanation/releases/download/latest/profanation.ipk) | Profanation Deluxe | [@pingflood](https://github.com/retrofw/profanation)
 [quake](https://github.com/retrofw/quake/releases/download/latest/quake.ipk) | Quake | [@gameblabla](https://github.com/gameblabla) 
 [quake2](https://github.com/retrofw/quake2/releases/download/latest/quake2.ipk) | Quake 2 | [@gameblabla](https://github.com/gameblabla) 
-[REminiscence](https://github.com/scooterpsu/REminiscence/releases/download/latest/reminiscence.ipk) | REminiscence | [@scooterpsu](https://github.com/scooterpsu) 
+[REminiscence](https://github.com/scooterpsu/REminiscence/releases/download/latest/reminiscence.ipk) | REminiscence | [@scooterpsu](https://github.com/scooterpsu/REminiscence) 
 [rockbot](https://github.com/retrofw/rockbot/releases/download/latest/rockbot.ipk) | Rockbot | [@pingflood](https://github.com/retrofw/rockbot) 
-[rott](https://github.com/scooterpsu/rott-rs97/releases/) | Rise Of The Triad | [@scooterpsu](https://github.com/scooterpsu/rott-rs97/releases/)
+[rott](https://github.com/scooterpsu/rott-rs97/releases/) | Rise Of The Triad | [@scooterpsu](https://github.com/scooterpsu/rott-rs97/)
 [sorr](https://github.com/retrofw/bennugd/releases/download/sorr/sorr.ipk) | Streets of Rage Remake | [@steward-fu](https://github.com/retrofw/bennugd) 
 [shifty](https://github.com/retrofw/shifty/releases/download/latest/shifty.ipk) | Shifty-Pills | [@pingflood](https://github.com/retrofw/shifty/releases) 
 [smw](https://github.com/retrofw/smw/releases/download/latest/smw.ipk) | Super Mario War | [@pingflood](https://github.com/retrofw/smw) 
 [spout](https://github.com/retrofw/spout/releases/download/latest/spout.ipk) | Spout | [@pingflood](https://github.com/retrofw/spout) 
-[srb2](https://github.com/retrofw/srb2/releases/download/latest/srb2.ipk) | Sonic Robo Blast 2 | [@pingflood](https://github.com/retrofw/srb2/releases)
+[srb2](https://github.com/retrofw/srb2/releases/download/latest/srb2.ipk) | Sonic Robo Blast 2 | [@pingflood](https://github.com/retrofw/srb2)
 [stransball2](https://github.com/retrofw/stransball2/releases/download/latest/stransball2.ipk) | Super Transball 2 | [@pingflood](https://github.com/retrofw/stransball2)
 [tileworld](https://github.com/retrofw/tileworld/releases/download/latest/tileworld.ipk) | Tile World | [@pingflood](https://github.com/retrofw/tileworld) 
 [wolf3d](https://github.com/scooterpsu/wolf3d/releases) | Wolfenstein 3D and Spear of Destiny | [@scooterpsu](https://github.com/scooterpsu/wolf3d) 
