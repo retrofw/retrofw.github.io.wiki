@@ -48,14 +48,7 @@ Download | Description | Dev / Port by
 
 Download | Description | Dev / Port by
 :------:|:------|:------:
-[BattLog](https://github.com/pingflood/battlog/releases/latest/download/battlog.opk) | 
-<details>
-  <summary>Log battery discharge profile</summary>
-
-[battlog](https://user-images.githubusercontent.com/348516/54378382-f3f3e780-4665-11e9-91d4-45d640d18893.png)
-</details>
-
- | [@pingflood](https://github.com/pingflood)
+[BattLog](https://github.com/pingflood/battlog/releases/latest/download/battlog.opk) | Log battery discharge profile | [@pingflood](https://github.com/pingflood)
 [IO Tester](https://github.com/pingflood/iotester/releases/download/initial/iotester.ipk) | Input/output tester for the RetroGame | [@pingflood](https://github.com/pingflood)
 [PixMassage](https://github.com/pingflood/pixmassage/releases/latest/download/pixmassage.opk) | Try to fix LCD stuck pixel | [@pingflood](https://github.com/pingflood)
 [GPmark](https://github.com/pingflood/gpmark/releases/download/latest/gpmark.ipk) | Graphics benchmark | [@pingflood](https://github.com/pingflood)
