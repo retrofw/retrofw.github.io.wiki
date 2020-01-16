@@ -121,7 +121,7 @@ Download | Title | Dev / Port by
 [mrdrillux](https://github.com/retrofw/mrdrillux/releases/download/latest/mrdrillux.ipk) | Mr Drillux | [@jbanes](https://github.com/jbanes) 
 [openjazz](https://github.com/scooterpsu/OpenJazz/releases/download/latest/openjazz.opk) | OpenJazz (Jazz Jackrabbit) | [@scooterpsu](https://github.com/scooterpsu/OpenJazz) 
 [opentyrian](https://github.com/retrofw/opentyrian/releases/latest/download/opentyrian.opk) | <details><summary>Open Tyrian</summary>![opentyrian](https://user-images.githubusercontent.com/348516/58504960-32c41480-8162-11e9-983b-288c97f497a6.png)</details> | [@pingflood](https://github.com/retrofw/opentyrian) 
-[pang](https://github.com/retrofw/pang/releases/download/latest/pang.ipk) | Pang | [@pingflood](https://github.com/retrofw/pang) 
+[pang](https://github.com/retrofw/pang/releases/latest/download/pang.opk) | <details><summary>Pang</summary>![pang](https://user-images.githubusercontent.com/348516/72532278-e09b4500-3851-11ea-91f2-aee0a8061d17.png)</details> | [@pingflood](https://github.com/retrofw/pang) 
 [profanation](https://github.com/retrofw/profanation/releases/download/latest/profanation.ipk) | Profanation Deluxe | [@pingflood](https://github.com/retrofw/profanation)
 [quake](https://github.com/retrofw/quake/releases/download/latest/quake.ipk) | Quake | [@gameblabla](https://github.com/gameblabla) 
 [quake2](https://github.com/retrofw/quake2/releases/download/latest/quake2.ipk) | Quake 2 | [@gameblabla](https://github.com/gameblabla) 
