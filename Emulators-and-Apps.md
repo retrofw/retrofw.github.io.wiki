@@ -115,8 +115,7 @@ Download | Title | Dev / Port by
 [just4qix](https://github.com/retrofw/just4qix/releases/latest/download/just4qix.opk) | <details><summary>Just4Qix</summary>![just4qix](https://user-images.githubusercontent.com/348516/58564834-1082d300-8204-11e9-9ed5-dc080ab5aa4c.png)</details> | [@pingflood](https://github.com/retrofw/just4qix)
 [kof](https://github.com/retrofw/bennugd/releases/download/kof/kof.ipk) | KOF Flames Of Courage | [@steward-fu](https://github.com/retrofw/bennugd) 
 [liero](https://github.com/pingflood/liero/releases/latest/download/liero.opk) | <details><summary>Liero</summary>![liero](https://user-images.githubusercontent.com/348516/58580864-7a12d980-8224-11e9-8f93-a65db101424f.png)</details> | [@pingflood](https://github.com/pingflood/liero) 
-[meritous](https://github.com/retrofw/meritous/releases/latest/download/meritous.opk) | <details><summary>Meritous</summary>![meritous](https://user-images.githubusercontent.com/348516/72530869-112daf80-384f-11ea-81bc-f27f4642eab7.png)</details>
-| [@pingflood](https://github.com/retrofw/meritous) 
+[meritous](https://github.com/retrofw/meritous/releases/latest/download/meritous.opk) | <details><summary>Meritous</summary>![meritous](https://user-images.githubusercontent.com/348516/72530869-112daf80-384f-11ea-81bc-f27f4642eab7.png)</details> | [@pingflood](https://github.com/retrofw/meritous) 
 [Midnight Wild](http://crait.net/download.php?file=MidnightWildLDK.zip) | Midnight Wild | [@crait](http://crait.net/) 
 [mrdrillux](https://github.com/retrofw/mrdrillux/releases/download/latest/mrdrillux.ipk) | Mr Drillux | [@jbanes](https://github.com/jbanes) 
 [openjazz](https://github.com/scooterpsu/OpenJazz/releases/download/latest/openjazz.opk) | OpenJazz (Jazz Jackrabbit) | [@scooterpsu](https://github.com/scooterpsu/OpenJazz) 
