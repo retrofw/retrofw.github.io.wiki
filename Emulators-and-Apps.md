@@ -128,7 +128,7 @@ Download | Title | Dev / Port by
 [rockbot](https://github.com/retrofw/rockbot/releases/download/latest/rockbot.ipk) | Rockbot | [@pingflood](https://github.com/retrofw/rockbot) 
 [rott](https://github.com/scooterpsu/rott-rs97/releases/) | <details><summary>Rise Of The Triad</summary>![rott](https://user-images.githubusercontent.com/3433982/60521264-f3cf3480-9cb4-11e9-878a-61d22820e9c4.png)</details> | [@scooterpsu](https://github.com/scooterpsu/rott-rs97/)
 [sorr](https://github.com/retrofw/bennugd/releases/download/sorr/sorr.ipk) | Streets of Rage Remake | [@steward-fu](https://github.com/retrofw/bennugd) 
-[shifty](https://github.com/retrofw/shifty/releases/download/latest/shifty.ipk) | Shifty-Pills | [@pingflood](https://github.com/retrofw/shifty/releases) 
+[shifty](https://github.com/retrofw/shifty/releases/latest/download/shifty.opk) | <details><summary>Shifty Pills</summary>![shifty](https://user-images.githubusercontent.com/348516/72733384-89111800-3b76-11ea-94b5-62aef82e59f0.png)</details> | [@pingflood](https://github.com/retrofw/shifty/releases) 
 [smw](https://github.com/retrofw/smw/releases/download/latest/smw.ipk) | Super Mario War | [@pingflood](https://github.com/retrofw/smw) 
 [spout](https://github.com/retrofw/spout/releases/download/latest/spout.ipk) | Spout | [@pingflood](https://github.com/retrofw/spout) 
 [srb2](https://github.com/retrofw/srb2/releases/latest/download/srb2.opk) | <details><summary>Sonic Robo Blast 2</summary>![srb2](https://user-images.githubusercontent.com/348516/58577463-e4c01700-821c-11e9-94ca-07efa1e993b7.png)</details> | [@pingflood](https://github.com/retrofw/srb2)
