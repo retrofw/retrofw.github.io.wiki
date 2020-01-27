@@ -117,7 +117,7 @@ Download | Title | Dev / Port by
 [liero](https://github.com/pingflood/liero/releases/latest/download/liero.opk) | <details><summary>Liero</summary>![liero](https://user-images.githubusercontent.com/348516/58580864-7a12d980-8224-11e9-8f93-a65db101424f.png)</details> | [@pingflood](https://github.com/pingflood/liero) 
 [meritous](https://github.com/retrofw/meritous/releases/latest/download/meritous.opk) | <details><summary>Meritous</summary>![meritous](https://user-images.githubusercontent.com/348516/72530869-112daf80-384f-11ea-81bc-f27f4642eab7.png)</details> | [@pingflood](https://github.com/retrofw/meritous) 
 [Midnight Wild](http://crait.net/download.php?file=MidnightWildLDK.zip) | Midnight Wild | [@crait](http://crait.net/) 
-[mrdrillux](https://github.com/retrofw/mrdrillux/releases/download/latest/mrdrillux.ipk) | Mr Drillux | [@jbanes](https://github.com/jbanes) 
+[mrdrillux](https://github.com/jbanes/rs97-mrdrillux/releases/latest) | Mr Drillux | [@jbanes](https://github.com/jbanes) 
 [openjazz](https://github.com/scooterpsu/OpenJazz/releases/download/latest/openjazz.opk) | OpenJazz (Jazz Jackrabbit) | [@scooterpsu](https://github.com/scooterpsu/OpenJazz) 
 [opentyrian](https://github.com/retrofw/opentyrian/releases/latest/download/opentyrian.opk) | <details><summary>Open Tyrian</summary>![opentyrian](https://user-images.githubusercontent.com/348516/58504960-32c41480-8162-11e9-983b-288c97f497a6.png)</details> | [@pingflood](https://github.com/retrofw/opentyrian) 
 [pang](https://github.com/retrofw/pang/releases/latest/download/pang.opk) | <details><summary>Pang</summary>![pang](https://user-images.githubusercontent.com/348516/72532278-e09b4500-3851-11ea-91f2-aee0a8061d17.png)</details> | [@pingflood](https://github.com/retrofw/pang) 
