@@ -77,7 +77,7 @@ Download | System | Dev / Port by
 [openbor](https://github.com/retromsx/retrofw_ipks/releases/latest/download/openbor.ipk) | Open BOR | [@retromsx](https://github.com/retromsx) 
 [oswan](https://github.com/retrofw/oswan/releases/download/latest/oswan.ipk) | WonderSwan | [@gameblabla](https://github.com/gameblabla) 
 [pcsx4all](https://github.com/pingflood/pcsx4all/releases/latest/download/pcsx4all.opk) | Playstation (PSOne) | [@pingflood](https://github.com/pingflood/pcsx4all) 
-[picodrive](https://github.com/pingflood/picodrive/releases/download/latest/picodrive.ipk) | Mega Drive / Sega CD / Master System / Game Gear | [@pingflood](https://github.com/pingflood/picodrive) 
+[picodrive](https://github.com/pingflood/picodrive/releases/latest/download/picodrive.opk) | Mega Drive / Sega CD / Master System / Game Gear | [@pingflood](https://github.com/pingflood/picodrive) 
 [pocketsnes](https://github.com/pingflood/pocketsnes/releases/latest/download/pocketsnes.opk) | Super NES | [@pingflood](https://github.com/pingflood/pocketsnes) 
 [pokemini](https://github.com/pingflood/pokemini/releases/download/latest/pokemini.ipk) | PokéMini | [@pingflood](https://github.com/pingflood/pokemini) 
 [prosystem-od](https://github.com/pingflood/prosystem-od/releases/prosystem-od/download/prosystem-od.opk) | Atari 7800 | [@pingflood](https://github.com/pingflood/prosystem-od) 
