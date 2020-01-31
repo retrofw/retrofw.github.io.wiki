@@ -64,7 +64,7 @@ Download | System | Dev / Port by
 [dingux-atari](https://github.com/pingflood/dingux-atari/releases/latest/download/dingux-atari.opk) | Atari 800 | [@pingflood](https://github.com/pingflood/dingux-atari) 
 [dingux-cap32](https://github.com/pingflood/dingux-cap32/releases/latest/download/dingux-cap32.opk) | Amstrad CPC | [@pingflood](https://github.com/pingflood/dingux-cap32) 
 [dingux-msx](https://github.com/pingflood/dingux-msx/releases/latest/download/dingux-msx.opk) | MSX | [@pingflood](https://github.com/pingflood/dingux-msx) 
-[dosbox](https://github.com/retrofw/dosbox/releases/download/latest/dosbox.ipk) | DOSBox - MS-DOS Emulator | [@jbanes](https://github.com/jbanes) 
+[dosbox](https://github.com/jbanes/rs97-dosbox/releases/latest) | DOSBox - MS-DOS Emulator | [@jbanes](https://github.com/jbanes) 
 [fba-a320](https://github.com/pingflood/fba-a320/releases/latest/download/fba-a320.opk) | FB Alpha - Arcade and Console - A320 version | [@pingflood](https://github.com/pingflood/fba-a320) 
 [fbasdl](https://github.com/pingflood/fba-sdl/releases/download/latest/fbasdl.ipk) | FB Alpha - Arcade and Console - GCW0 version | [@pingflood](https://github.com/pingflood/fba-sdl)
 [fceux](https://github.com/pingflood/fceux/releases/latest/download/fceux.opk) | NES | [@pingflood](https://github.com/pingflood/fceux) 
