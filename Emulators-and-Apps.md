@@ -86,7 +86,7 @@ Download | System | Dev / Port by
 [scummvm](https://github.com/jbanes/scummvm/releases/tag/2.1.0-RetroFW-RC5) | ScummVM | [@jbanes](https://github.com/jbanes/scummvm) 
 [sms_sdl](https://github.com/retrofw/sms_sdl/releases/download/latest/sms_sdl.ipk) | Master System / Game Gear | [@gameblabla](https://github.com/gameblabla) 
 [speccy](https://github.com/pingflood/speccy/releases/download/latest/speccy.ipk) | ZX Spectrum | [@pingflood](https://github.com/pingflood/speccy) 
-[temper](https://github.com/retrofw/temper/releases/download/latest/temper.ipk) | PC-Engine | [@gameblabla](https://github.com/gameblabla) 
+[temper](https://github.com/jbanes/temper/releases/latest/) | PC-Engine | [@jbanes](https://github.com/jbanes/temper) 
 [uae4all](https://github.com/retrofw/uae4all/releases/download/latest/uae4all.ipk) | Amiga | [@pingflood](https://github.com/retrofw/uae4all) 
 [vice](https://github.com/retrofw/vice/releases/download/latest/vice.ipk) | Commodore 64 | [@gameblabla](https://github.com/gameblabla) 
 [potator](https://github.com/turtleletortue/potator/releases/latest/download/potator.ipk) | Watara Supervision | [@turtleletortue](https://github.com/turtleletortue/potator)
