@@ -89,7 +89,7 @@ Download | System | Dev / Port by
 [temper](https://github.com/jbanes/temper/releases/latest/) | PC-Engine ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@jbanes](https://github.com/jbanes/temper) 
 [uae4all](https://github.com/retrofw/uae4all/releases/download/latest/uae4all.ipk) | Amiga | [@pingflood](https://github.com/retrofw/uae4all) 
 [vice](https://github.com/retrofw/vice/releases/download/latest/vice.ipk) | Commodore 64 | [@gameblabla](https://github.com/gameblabla) 
-[potator](https://github.com/turtleletortue/potator/releases/latest/download/potator.ipk) | Watara Supervision | [@turtleletortue](https://github.com/turtleletortue/potator)
+[potator](https://github.com/turtleletortue/potator/releases/latest/download/potator.opk) | Watara Supervision | [@turtleletortue](https://github.com/turtleletortue/potator)
 
 ### Ports
 
