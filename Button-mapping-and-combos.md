@@ -1,28 +1,28 @@
 ## Boot Combos
 
-These actions can be triggered on boot sequence, right after the RetroFW bootlogo is displayed on screen.
+These actions can be triggered on boot sequence right after the RetroFW bootlogo is displayed on screen.
 
-| Buttons | Action |
+| Input | Action |
 | --- | --- |
-| Hold Power or Select + A or B | Recovery mode |
-| Hold Power or Select) + Y  | Developer mode with USB Network |
-| Hold R | Boot kernel on external SD card |
+| SELECT + B (hold) | Recovery mode |
+| SELECT + Y (hold) | Developer mode with USB Network |
+| R (hold) | Boot kernel on external SD card |
 
 ## System combos
 
 These actions can be triggered after the system has booted. They are system wide and works over any app or emulator running.
 
-| Buttons | Action |
+| Input | Action |
 | --- | --- |
-| Select + Power | Kill all running apps |
-| Hold power 1s  | Enter suspend mode |
-| Hold power >4s | Power off the device |
+| SELECT + POWER | Kill all running apps |
+| POWER (hold 1s)  | Enter suspend mode |
+| POWER (hold >4s) | Power off the device |
 
 ## GMenuNX actions
 
-GMenuNX is the official RetroFW interface. These actions can be triggered while using it only (will not work over emulators)
+GMenuNX is the official RetroFW interface. These actions can be triggered while using it only (will not work over emulators).
 
-| Buttons | Action |
+| Input | Action |
 | --- | --- |
 | A  | Accept / Launch selected link / Confirm action |
 | B  | Back / Cancel action |
@@ -37,8 +37,9 @@ GMenuNX is the official RetroFW interface. These actions can be triggered while 
 | POWER or START (hold)  | Bring up Poweroff dialog / Wake up from suspend |
 | TV-Out  | Connect/Disconnect the TV-out jack to toggle TV-out signal |
 
-In GMenuNX settings
-| Buttons | Action |
+In GMenuNX settings:
+
+| Input | Action |
 | --- | --- |
 | A, LEFT, RIGHT  | Accept, select or toggle setting |
 | B  | Back or cancel edits and return |
