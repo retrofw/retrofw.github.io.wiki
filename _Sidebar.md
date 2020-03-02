@@ -5,6 +5,8 @@
 * [Bug Reporting](https://github.com/retrofw/firmware/issues)
 * [[Making Games]]
 * [[USB Networking]]
+* [[Button mapping and combos]]
+* [Changelog](https://retrofw.github.io/CHANGELOG)
 
 **Emulators**
 * Arcade
