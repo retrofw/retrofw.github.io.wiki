@@ -13,9 +13,13 @@ Windows:
 1. Use 255.255.255.0 for the subnet mask. 
 1. Hit Ok.
 
-Linux:
-
-[Needs expansion]
+Linux (Tested on MX Linux with XFCE):
+1. Go to Advanced Network Configurations in system settings.
+1. Double click on the most recently plugged wired connection interface.
+1. Go to the IPv4 tab
+1. Add a new static address
+1. Set 169.254.1.2 as address, 255.255.255.0 as mask and leave Gateway empty.
+1. Click on Save.
 
 ## Telnet
 
