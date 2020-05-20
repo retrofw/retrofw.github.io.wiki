@@ -53,7 +53,7 @@ Download | Description | Dev / Port by
 [PixMassage](https://github.com/pingflood/pixmassage/releases/latest/download/pixmassage.opk) | <details><summary>Try to fix LCD stuck pixel</summary>![pixmassage](https://user-images.githubusercontent.com/348516/54378131-631d0c00-4665-11e9-86c2-ddc3880de5d2.png)</details> | [@pingflood](https://github.com/pingflood/pixmassage)
 [GPmark](https://github.com/pingflood/gpmark/releases/download/latest/gpmark.ipk) | Graphics benchmark | [@pingflood](https://github.com/pingflood/gpmark)
 ~~[Midi Enabler](https://github.com/scooterpsu/midi-enabler/releases/download/latest/midi-enabler.ipk)~~ | ~~Midi Enabler for RetroFW v1.2~~ | [@scooterpsu](https://github.com/scooterpsu/midi-enabler)
-[Terminal](https://ozgur.kazancci.com/jutleys/10-RG-300/IPK%20Files/apps/st-sdl-terminal.ipk) | Command-line terminal application | |
+[Terminal](https://github.com/retrofw/rs97_st-sdl/releases/download/2019-02-23/st-sdl-terminal.ipk) | Command-line terminal application | [@benob](https://github.com/benob/rs97_st-sdl) |
 
 ### Emulators
 
