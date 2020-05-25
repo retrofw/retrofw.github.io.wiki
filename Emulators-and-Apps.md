@@ -36,7 +36,7 @@ The following list is a curated catalog of **OPK** and **IPK** _(Install Package
 
 Download | Description | Dev / Port by
 :------:|:------|:------:
-[GMenuNX](https://github.com/pingflood/gmenunx/releases/download/latest/gmenunx.ipk) | SDL frontend and launcher | [@pingflood](https://github.com/pingflood/gmenunx)
+[SimpleMenu](https://github.com/fgl82/simplemenu/releases/) | SDL frontend and launcher | [@fgl82](https://github.com/fgl82/simplemenu)
 [PyMenu](https://github.com/JackD83/PyMenu/releases/latest) | Python frontend and launcher | [@JackD83](https://github.com/JackD83/PyMenu)
 [Commander](https://github.com/retrofw/dinguxcommander/releases/download/latest/commander.ipk) | File manager | [@jbanes](https://github.com/jbanes) 
 [Glutexto](https://github.com/retrofw/glutexto/releases/download/latest/glutexto.ipk) | Text editor | [@jbanes](https://github.com/jbanes) 
