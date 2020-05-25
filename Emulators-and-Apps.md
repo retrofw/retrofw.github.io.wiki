@@ -105,7 +105,7 @@ Download | Title | Dev / Port by
 [chocolate-doom](https://github.com/retrofw/chocolate-doom/releases/download/latest/chocolate-doom.ipk) | Chocolate Doom | [@gameblabla](https://github.com/gameblabla) 
 [Circuit Dude](http://crait.net/download.php?file=CircuitDudeLDK.zip) | Circuit Dude | [@crait](http://crait.net/) 
 [czdoom](https://github.com/scooterpsu/czdoom/releases/download/latest/czdoom.opk) | CZDoom | [@scooterpsu](https://github.com/scooterpsu/czdoom) 
-[DevilutionX](https://github.com/glebm/devilutionX/releases/download/0.5.0.300/devilutionx-retrofw.ipk) | DevilutionX (Diablo 1) | [@glebm](https://github.com/glebm/devilutionX/) 
+[DevilutionX](https://github.com/glebm/devilutionX/releases/) | DevilutionX (Diablo 1) | [@glebm](https://github.com/glebm/devilutionX/) 
 [eduke32](https://github.com/retrofw/eduke32/releases/latest/download/eduke32.opk) | <details><summary>Eduke32 (Duke Nukem 3D)</summary>![eduke32](https://user-images.githubusercontent.com/348516/72466702-286d8e00-37b8-11ea-89be-a8ef5996eb37.png)</details> | [@pingflood](https://github.com/retrofw/eduke32) 
 [fheroes2](https://github.com/retrofw/fheroes2/releases/latest/download/fheroes2.opk) | <details><summary>FHeroes2 (Free Heroes 2 Engine)</summary>![fheroes2](https://user-images.githubusercontent.com/348516/58577393-ba6e5980-821c-11e9-817b-5e70a45140d9.png)</details> | [@pingflood](https://github.com/retrofw/fheroes2)
 [ganbare](https://github.com/retrofw/Ganbare-Natsuki-San/releases/download/latest/ganbare.ipk) | Ganbare-Natsukisan | [@gameblabla](https://github.com/gameblabla) 
