@@ -59,7 +59,8 @@ Download | Description | Dev / Port by
 
 Download | System | Dev / Port by
 :------:|:------|:------:
-[colem](https://github.com/pingflood/colem/releases/latest/download/colem.opk) | ColecoVision | [@pingflood](https://github.com/pingflood/colem) 
+[colem](https://github.com/pingflood/colem/releases/latest/download/colem.opk) | ColecoVision | [@pingflood](https://github.com/pingflood/colem)
+[daphne](https://github.com/Poligraf/daphneretrofw/releases/download/1/Daphne.opk) | Daphne (beta version) | [@Poligraf](https://github.com/Poligraf/daphneretrofw) 
 [dingux-2600](https://github.com/pingflood/dingux-2600/releases/latest/download/dingux-2600.opk) | Atari 2600 | [@pingflood](https://github.com/pingflood/dingux-2600) 
 [dingux-atari](https://github.com/pingflood/dingux-atari/releases/latest/download/dingux-atari.opk) | Atari 800 | [@pingflood](https://github.com/pingflood/dingux-atari) 
 [dingux-cap32](https://github.com/pingflood/dingux-cap32/releases/latest/download/dingux-cap32.opk) | Amstrad CPC | [@pingflood](https://github.com/pingflood/dingux-cap32) 
