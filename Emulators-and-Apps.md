@@ -43,6 +43,7 @@ Download | Description | Dev / Port by
 [gnash](https://github.com/retrofw/gnash/releases/download/latest/gnash.ipk) | Gnash | [@gameblabla](https://github.com/gameblabla) 
 [lgpt](https://github.com/retrofw/lgpt/releases/download/latest/lgpt.ipk) | LittleGPTracker | [@gameblabla](https://github.com/gameblabla) 
 [o2xiv](https://github.com/scooterpsu/o2xiv/releases) | o2xiv -  Image Viewer | [@scooterpsu](https://github.com/scooterpsu) 
+[BittCalc](https://github.com/szymor/bittboy-calc/releases/download/v0.1-retrofw/calc.opk) | BittCalc -  Calculator | [@szymor](https://github.com/szymor) 
 
 ### Tools
 
