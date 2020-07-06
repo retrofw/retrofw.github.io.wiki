@@ -10,7 +10,7 @@ Additional instructions for software with additional support are below.
 
 ## EDuke
 
-[TBD] 
+Use the settings menu to configure the joystick controls. (Work in progress. More precise instructions to follow.)
 
 ## OpenTyrian
 
