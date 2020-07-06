@@ -20,4 +20,20 @@ When starting the 2 player mode, set the controls to Joystick 1 and Joystick 2.
 
 ## PicoDrive
 
-[TBD]
+PicoDrive needs to be configured to use the gamepad controllers. 
+
+1. Pick the game you want to play
+2. Press start+select on the main system to enter the PicoDrive menu
+3. Go to Settings > Controls
+4. Select “Player 1”
+5. Use the X button to wipe out the current controls for each line item
+6. For each line hit A and press the button on the control pad you want to use
+7. Return to the Controls menu and perform steps 5 & 6 for “Player 2”
+
+If you want to make the controls on the main unit usable, perform the following steps:
+
+1. Enter the "Emulator Controls" menu and use X to blank out all the settings except "Enter menu"
+2. Re-Enter the "Player 1" menu and set the main unit controls for each line. These controls will stack upon the gamepad control.
+3. All controls should now be working as expected.
+
+While it is possible to save the controls to the global configuration file, the Player 1 and Emulator Controls will be reset each time you restart PicoDrive.
