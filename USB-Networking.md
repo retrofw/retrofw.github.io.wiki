@@ -5,13 +5,18 @@ It may just work without any configuration, as it uses the [APIA](https://www.we
 
 If you are unable to telnet in, you may need to set an IP for the new network connection.
 
-Windows:
+### Windows
 1. Go to Network Connections. 
 1. Right-click the connection that says "USB Ethernet/RNDIS Gadget" and go to Properties.
 1. Click Internet Protocol Version 4 and hit the Properties button.
 1. Select "use the following IP address" and in the IP address field put 169.254.1.2. 
 1. Use 255.255.255.0 for the subnet mask. 
 1. Hit Ok.
+
+### Linux (iproute2)
+1. Find the new network device (eg, from `dmesg` or `ip link`, for example "enp7s0f3u1i1" or "usb0").
+2. Add the APIA IP address and netmask (`sudo ip addr add 169.254.1.2/24 dev enp7s0f3u1i1`)
+3. Bring the link up (`sudo ip link set enp7s0f3u1i1 up`)
 
 ## Telnet
 
