@@ -85,7 +85,7 @@ Download | System | Dev / Port by
 [pokemini](https://github.com/pingflood/pokemini/releases/download/latest/pokemini.ipk) | PokéMini | [@pingflood](https://github.com/pingflood/pokemini) 
 [prosystem-od](https://github.com/pingflood/prosystem-od/releases/latest/download/prosystem-od.opk) | Atari 7800 | [@pingflood](https://github.com/pingflood/prosystem-od) 
 [race-od](https://github.com/pingflood/race-od/releases/latest/download/race-od.opk) | Neo Geo Pocket | [@pingflood](https://github.com/pingflood/race-od) 
-[regba](https://github.com/pingflood/regba/releases/latest/download/regba.opk) | Game Boy Advance | [@pingflood](https://github.com/pingflood/regba) 
+[regba](https://github.com/pingflood/regba/releases/latest/download/regba.opk) | Game Boy Advance ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@pingflood](https://github.com/pingflood/regba) 
 [scummvm](https://github.com/jbanes/scummvm/releases/tag/2.1.0-RetroFW-RC5) | ScummVM | [@jbanes](https://github.com/jbanes/scummvm) 
 [sms_sdl](https://github.com/retrofw/sms_sdl/releases/download/latest/sms_sdl.ipk) | Master System / Game Gear | [@gameblabla](https://github.com/gameblabla) 
 [speccy](https://github.com/pingflood/speccy/releases/download/latest/speccy.ipk) | ZX Spectrum | [@pingflood](https://github.com/pingflood/speccy) 
