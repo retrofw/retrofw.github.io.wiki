@@ -1,18 +1,5 @@
 _RetroFW_ supports both **.OPK** and **.IPK** package formats. To install them follow the next instructions:
 
-## Install IPK
-
-1. Download and save the desired **.ipk** to your device. You can save in any folder, even in the external SD card.
-1. Using the the GMenuNX's Explorer, browse to the **.ipk** you want to install.
-1. Select the **.ipk** and wait for the installation to finish. A message will be displayed on screen when it's done.
-1. When the installation is done, go back to main screen and try your just installed application.
-
-### Notes:
-
-* It's common to see some warnings like **pkg_get_installed_files: failed** when installing, don't worry, just check if worked.
-* Most emulators requires to find the roms, if you are using an external SD card you can access it in to the root of the system (previous of **retrofw** folder). Inside the **/media** folder, usually the directory named **mmcblk1p1** is your external SD card.
-
-
 ## Install OPK:
 
 1. Download and save the desired **.opk** to your device. You have to save it into a top-level directory on your SD Card (e.g. "H:\data" or "H:\opk").
@@ -28,6 +15,17 @@ _RetroFW_ supports both **.OPK** and **.IPK** package formats. To install them f
 * You can manually install a single OPK file by using the GMenuNX's file Explorer.
 
 
+## Install IPK
+
+1. Download and save the desired **.ipk** to your device. You can save in any folder, even in the external SD card.
+1. Using the the GMenuNX's Explorer, browse to the **.ipk** you want to install.
+1. Select the **.ipk** and wait for the installation to finish. A message will be displayed on screen when it's done.
+1. When the installation is done, go back to main screen and try your just installed application.
+
+### Notes:
+
+* It's common to see some warnings like **pkg_get_installed_files: failed** when installing, don't worry, just check if worked.
+* Most emulators requires to find the roms, if you are using an external SD card you can access it in to the root of the system (previous of **retrofw** folder). Inside the **/media** folder, usually the directory named **mmcblk1p1** is your external SD card.
 ## Package list
 
 The following list is a curated catalog of **OPK** and **IPK** _(Install Packages)_ available for the _RetroFW_.
