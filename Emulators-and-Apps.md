@@ -75,7 +75,7 @@ Download | System | Dev / Port by
 [jzintv](https://github.com/pingflood/jzintv/releases/download/latest/jzintv.ipk) | Intellivision | [@pingflood](https://github.com/pingflood/jzintv) 
 [mame4all](https://gitlab.com/bopbopbopbop/mame4all-rs97/-/tags) | MAME / Arcade | [@bopbopbopbop](https://gitlab.com/bopbopbopbop/mame4all-rs97) 
 [neo4all](https://github.com/pingflood/neo4all/releases/latest/download/neo4all.opk) | NeoGeo CD | [@pingflood](https://github.com/pingflood/neo4all) 
-[openbor](https://github.com/Poligraf/openbor_retrofw_6391/releases) | Open BOR | [@Poligraf](https://github.com/Poligraf) 
+[openbor](https://github.com/Poligraf/openbor_retrofw_6391/releases/tag/2) | Open BOR | [@Poligraf](https://github.com/Poligraf/openbor_retrofw_6391) 
 [oswan](https://github.com/retrofw/oswan/releases/download/latest/oswan.ipk) | WonderSwan | [@gameblabla](https://github.com/gameblabla) 
 [pcsx4all](https://github.com/pingflood/pcsx4all/releases/latest/download/pcsx4all.opk) | Playstation (PSOne) | [@pingflood](https://github.com/pingflood/pcsx4all) 
 [picodrive](https://github.com/pingflood/picodrive/releases/latest/download/picodrive.opk) <a href="https://github.com/retrofw/retrofw.github.io/wiki/RetroArcade-Mini#picodrive">![Partial RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad-half24px.png?raw=true)</a>| Mega Drive / Sega CD / Sega 32X | [@pingflood](https://github.com/pingflood/picodrive) 
