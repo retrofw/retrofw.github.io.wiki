@@ -86,6 +86,8 @@ Download | System | Dev / Port by
 [regba](https://github.com/pingflood/regba/releases/latest/download/regba.opk) | Game Boy Advance ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@pingflood](https://github.com/pingflood/regba) 
 [scummvm](https://github.com/jbanes/scummvm/releases/tag/2.1.0-RetroFW-RC5) | ScummVM | [@jbanes](https://github.com/jbanes/scummvm) 
 [sms_sdl](https://github.com/retrofw/sms_sdl/releases/download/latest/sms_sdl.ipk) | Master System / Game Gear | [@gameblabla](https://github.com/gameblabla) 
+[fuse](https://github.com/plrguez/fuse-od/releases) | ZX Spectrum | [@plrguez]
+(https://github.com/plrguez/fuse-od)
 [speccy](https://github.com/pingflood/speccy/releases/download/latest/speccy.ipk) | ZX Spectrum | [@pingflood](https://github.com/pingflood/speccy) 
 [temper](https://github.com/jbanes/temper/releases/latest/) | PC-Engine ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@jbanes](https://github.com/jbanes/temper) 
 [uae4all](https://github.com/retrofw/uae4all/releases/download/latest/uae4all.ipk) | Amiga | [@pingflood](https://github.com/retrofw/uae4all) 
