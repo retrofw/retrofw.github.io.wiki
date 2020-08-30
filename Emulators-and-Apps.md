@@ -104,7 +104,7 @@ Download | Title | Dev / Port by
 [cannonball](https://github.com/retrofw/cannonball/releases/download/latest/cannonball.ipk) | The Enhanced OutRun Engine | [@gameblabla](https://github.com/gameblabla) 
 [cavestory](https://github.com/retrofw/cavestory/releases/latest/download/cavestory.opk) | <details><summary>Cave Story</summary>![cavestory](https://user-images.githubusercontent.com/348516/58577433-d4a83780-821c-11e9-820f-270ea35d72de.png)</details> | [@pingflood](https://github.com/retrofw/cavestory)
 [chocolate-doom](https://github.com/retrofw/chocolate-doom/releases/download/latest/chocolate-doom.ipk) | Chocolate Doom | [@gameblabla](https://github.com/gameblabla) 
-[Circuit Dude](http://crait.net/download.php?file=CircuitDudeLDK.zip) | Circuit Dude | [@crait](http://crait.net/)
+[Circuit Dude](http://crait.net/download.php?file=CircuitDudeLDK.zip) | <details><summary>Circuit Dude</summary>![Circuit Dude](http://crait.net/i/CircuitDudeBB2.png)</details> | [@crait](http://crait.net/)
 [clue-1994](https://github.com/Poligraf/the-clue_retrofw/releases/download/1/clue.opk) | <details><summary>The Clue!</summary>![clue-1994](https://upload.wikimedia.org/wikipedia/en/7/7b/TheClue-HollandStreet.PNG)</details> | [@Poligraf](https://github.com/Poligraf/the-clue_retrofw)
 [commander-genius](https://github.com/Poligraf/Commander-Genius_retrofw/releases/download/1.8.3/cg.opk) | <details><summary>Commander Keen</summary>![commander-genius](https://upload.wikimedia.org/wikipedia/en/f/f7/Commander_Keen_Secret_of_the_Oracle_gameplay.jpg)</details> | [@Poligraf](https://github.com/Poligraf/Commander-Genius_retrofw)
 [czdoom](https://github.com/scooterpsu/czdoom/releases/download/latest/czdoom.opk) | CZDoom | [@scooterpsu](https://github.com/scooterpsu/czdoom) 
