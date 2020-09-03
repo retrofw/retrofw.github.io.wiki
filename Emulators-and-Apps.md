@@ -92,6 +92,7 @@ Download | System | Dev / Port by
 [uae4all](https://github.com/retrofw/uae4all/releases/download/latest/uae4all.ipk) | Amiga | [@pingflood](https://github.com/retrofw/uae4all) 
 [vice](https://github.com/retrofw/vice/releases/download/latest/vice.ipk) | Commodore 64 | [@gameblabla](https://github.com/gameblabla) 
 [potator](https://github.com/turtleletortue/potator/releases/latest/download/potator.opk) | Watara Supervision | [@turtleletortue](https://github.com/turtleletortue/potator)
+[dingux-vectrex](https://github.com/pingflood/dingux-vectrex/releases/latest/download/dingux-vectrex.opk) | Dingux-Vectrex | [@pingflood](https://github.com/pingflood/dingux-vectrex)
 
 ### Ports
 
