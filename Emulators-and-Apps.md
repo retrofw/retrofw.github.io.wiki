@@ -64,6 +64,7 @@ Download | System | Dev / Port by
 [dingux-atari](https://github.com/pingflood/dingux-atari/releases/latest/download/dingux-atari.opk) | Atari 800 | [@pingflood](https://github.com/pingflood/dingux-atari) 
 [dingux-cap32](https://github.com/pingflood/dingux-cap32/releases/latest/download/dingux-cap32.opk) | Amstrad CPC | [@pingflood](https://github.com/pingflood/dingux-cap32) 
 [dingux-msx](https://github.com/pingflood/dingux-msx/releases/latest/download/dingux-msx.opk) | MSX | [@pingflood](https://github.com/pingflood/dingux-msx) 
+[dingux-vectrex](https://github.com/pingflood/dingux-vectrex/releases/latest/download/dingux-vectrex.opk) | Dingux-Vectrex | [@pingflood](https://github.com/pingflood/dingux-vectrex)
 [dosbox](https://github.com/jbanes/rs97-dosbox/releases/latest) | DOSBox - MS-DOS Emulator | [@jbanes](https://github.com/jbanes) 
 [fba-a320](https://github.com/pingflood/fba-a320/releases/latest/download/fba-a320.opk) | FB Alpha - Arcade and Console - A320 version | [@pingflood](https://github.com/pingflood/fba-a320) 
 [fbasdl](https://github.com/pingflood/fba-sdl/releases/download/latest/fbasdl.ipk) | FB Alpha - Arcade and Console - GCW0 version | [@pingflood](https://github.com/pingflood/fba-sdl)
@@ -92,7 +93,6 @@ Download | System | Dev / Port by
 [uae4all](https://github.com/retrofw/uae4all/releases/download/latest/uae4all.ipk) | Amiga | [@pingflood](https://github.com/retrofw/uae4all) 
 [vice](https://github.com/retrofw/vice/releases/download/latest/vice.ipk) | Commodore 64 | [@gameblabla](https://github.com/gameblabla) 
 [potator](https://github.com/turtleletortue/potator/releases/latest/download/potator.opk) | Watara Supervision | [@turtleletortue](https://github.com/turtleletortue/potator)
-[dingux-vectrex](https://github.com/pingflood/dingux-vectrex/releases/latest/download/dingux-vectrex.opk) | Dingux-Vectrex | [@pingflood](https://github.com/pingflood/dingux-vectrex)
 
 ### Ports
 
