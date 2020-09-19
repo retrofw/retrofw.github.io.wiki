@@ -75,7 +75,7 @@ Download | System | Dev / Port by
 [handy](https://github.com/retrofw/handy/releases/download/latest/handy.ipk) | Atari Lynx | [@gameblabla](https://github.com/gameblabla) 
 [jzintv](https://github.com/retrofw/jzintv/releases/download/latest/jzintv.ipk) | Intellivision | [@pingflood](https://github.com/retrofw/jzintv) 
 [mame4all](https://gitlab.com/bopbopbopbop/mame4all-rs97/-/tags) | MAME / Arcade | [@bopbopbopbop](https://gitlab.com/bopbopbopbop/mame4all-rs97) 
-[midpath](hhttps://github.com/jbanes/midpath/releases/latest/download/midpath.opk) | MIDPath - Java J2ME | [@jbanes](https://github.com/jbanes/midpath)
+[midpath](https://github.com/jbanes/midpath/releases/latest/download/midpath.opk) | MIDPath - Java J2ME | [@jbanes](https://github.com/jbanes/midpath)
 [neo4all](https://github.com/retrofw/neo4all/releases/latest/download/neo4all.opk) | NeoGeo CD | [@pingflood](https://github.com/retrofw/neo4all) 
 [openbor](https://github.com/Poligraf/openbor_retrofw_6391/releases/tag/2) | Open BOR | [@Poligraf](https://github.com/Poligraf/openbor_retrofw_6391) 
 [oswan](https://github.com/retrofw/oswan/releases/download/latest/oswan.ipk) | WonderSwan | [@gameblabla](https://github.com/gameblabla) 
