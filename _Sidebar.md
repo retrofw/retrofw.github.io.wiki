@@ -22,6 +22,9 @@
 * PlayStation
   * [[PSX4All]]
 
+**Devices**
+* [[RetroArcade Mini]] (RS07)
+
 **Themes**
 * [[Fontixel]]
 
