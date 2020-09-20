@@ -63,7 +63,7 @@ Download | System | Dev / Port by
 [dingux-2600](https://github.com/retrofw/dingux-2600/releases/latest/download/dingux-2600.opk) | Atari 2600 | [@pingflood](https://github.com/retrofw/dingux-2600) 
 [dingux-atari](https://github.com/retrofw/dingux-atari/releases/latest/download/dingux-atari.opk) | Atari 800 | [@pingflood](https://github.com/retrofw/dingux-atari) 
 [dingux-cap32](https://github.com/retrofw/dingux-cap32/releases/latest/download/dingux-cap32.opk) | Amstrad CPC | [@pingflood](https://github.com/retrofw/dingux-cap32) 
-[dingux-msx](https://github.com/retrofw/dingux-msx/releases/latest/download/dingux-msx.ipk) | MSX | [@pingflood](https://github.com/retrofw/dingux-msx) 
+[dingux-msx](https://github.com/retrofw/dingux-msx/releases/latest/download/dingux-msx.opk) | MSX | [@pingflood](https://github.com/retrofw/dingux-msx) 
 [dingux-vectrex](https://github.com/retrofw/dingux-vectrex/releases/latest/download/dingux-vectrex.opk) | Dingux-Vectrex | [@pingflood](https://github.com/retrofw/dingux-vectrex)
 [dosbox](https://github.com/jbanes/rs97-dosbox/releases/latest) | DOSBox - MS-DOS Emulator | [@jbanes](https://github.com/jbanes) 
 [fba-a320](https://github.com/retrofw/fba-a320/releases/latest/download/fba-a320.opk) | FB Alpha - Arcade and Console - A320 version | [@pingflood](https://github.com/retrofw/fba-a320) 
