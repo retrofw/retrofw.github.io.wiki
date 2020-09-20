@@ -19,6 +19,8 @@
   * [[OhBoy]]
 * Java Games
   * [[MIDPath]]
+* Nintendo NES, Famicom Disk System
+  * [[FCEUX]]
 * PlayStation
   * [[PSX4All]]
 * Sega Genesis/Megadrive
