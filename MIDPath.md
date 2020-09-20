@@ -2,13 +2,21 @@ Midpath is an emulator designed to run Java games in .jar format. It is intended
 
 # Default Controls
 D-Pad - Directional Phone Pad
+
 A - Ok/Fire
+
 B - PhonePad 5 (Ok in some games)
+
 Y - Softbutton 1
+
 X - Softbutton 2 (Menu/Back button in many games)
+
 L - PhonePad 1
+
 R - PhonePad 3
+
 Start - PhonePad 0
+
 Select - PhonePad #
 
 # Usage
@@ -25,4 +33,4 @@ The Settings menu can be accessed by pressing Start and Select together. This al
 
 #  Compatibility
 
-It may be difficult to accurately gauge which games are compatible, given the wide variety of devices that they were built for. Some tips are to use a game built for a known-compatible phone, and to use games designed for supported resolutions. There is a community-run compatibility spreadsheet [https://docs.google.com/spreadsheets/d/1Bffte0Ir_V_27KeivGSNfkF0iAFzBPmzP2dXR7sFHU8/edit](here). Did your game freeze and become unresponsive? Use the Power(Menu) + Select  shortcut to force-close MIDPath.
+It may be difficult to accurately gauge which games are compatible, given the wide variety of devices that they were built for. Some tips are to use a game built for a known-compatible phone, and to use games designed for supported resolutions. There is a community-run compatibility spreadsheet [here](https://docs.google.com/spreadsheets/d/1Bffte0Ir_V_27KeivGSNfkF0iAFzBPmzP2dXR7sFHU8/edit). Did your game freeze and become unresponsive? Use the Power(Menu) + Select  shortcut to force-close MIDPath.
