@@ -17,6 +17,8 @@
 * GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
+* Java Games
+  * [[MIDPath]]
 * PlayStation
   * [[PSX4All]]
 
