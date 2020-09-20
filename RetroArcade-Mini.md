@@ -1,5 +1,11 @@
 The RetroArcade Mini (often referred to as the RS-07) is a small arcade machine that runs RetroFW. 
 
+![The RS07, showing the included gamepads and cables.](https://i.imgur.com/2fAYGzE.png)
+
+# Buying Guide
+
+When shopping for a RetroArcade compatible with RetroFW, it's important to carefully check the listing. There are around three different color variants that the machine comes in, all of which have six face buttons in addition to Start and Select. (A, B, X, Y, L, R) If the unit you are looking for only has four buttons, regardless of what it's called in the listing, it doesn't support RetroFW!
+
 # RetroArcade Button Layout
 
 The A and B buttons on the main unit are swapped when compared to many other button layouts. By default, RetroFW adheres to this layout, but it is possible to swap A and B on the main unit by changing a kernel variable with the following command:
