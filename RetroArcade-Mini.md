@@ -1,5 +1,13 @@
 The RetroArcade Mini (often referred to as the RS-07) is a small arcade machine that runs RetroFW. 
 
+# RetroArcade Button Layout
+
+The A and B buttons on the main unit are swapped when compared to many other button layouts. By default, RetroFW adheres to this layout, but it is possible to swap A and B on the main unit by changing a kernel variable with the following command:
+
+`echo 1 > /proc/jz/alt`
+
+This _could_ be run with the terminal app, but the change would be lost when you power-down your RetroArcade. One way to swap the buttons permanently would be to add the above command to autoexec.sh file present at the root of the internal SD card. Note that only the A and B buttons on the main unit are swapped. The buttons on the gamepads are not affected.
+
 # Gamepads
 
 The machine often ships with two external controllers that can plug into the machine and be used instead of the arcade controls. The main controls of RetroFW consoles are read as keyboard presses. Gamepads are different in that they are read as USB Gamepads by the Linux kernel. Software needs to have Linux gamepad support added using either SDL APIs or direct reads from the /dev/input devices.
