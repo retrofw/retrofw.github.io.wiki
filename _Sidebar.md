@@ -21,6 +21,8 @@
   * [[MIDPath]]
 * PlayStation
   * [[PSX4All]]
+* Sega Genesis/Megadrive
+  * [[PicoDrive]]
 
 **Devices**
 * [[RetroArcade Mini]] (RS07)
