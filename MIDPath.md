@@ -21,7 +21,7 @@ Select - PhonePad #
 
 # Usage
 
-Installing the .opk gives you three shortcuts: a silver “MIDPath” in the emus section, and a “Java J2ME” shortcut resembling a blue cup in both the emus and systems sections.
+Installing the .opk gives you two shortcuts: a silver “MIDPath” in the emus section, and a “Java J2ME” shortcut resembling a blue cup in the systems sections.
 
 The Java J2ME shortcut is a Launcher that functions like most emulator Launchers on RetroFW: the file selector is opened and you browse to wherever your games are located.
 
