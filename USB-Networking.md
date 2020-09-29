@@ -18,6 +18,10 @@ If you are unable to telnet in, you may need to set an IP for the new network co
 2. Add the APIA IP address and netmask (`sudo ip addr add 169.254.1.2/24 dev enp7s0f3u1i1`)
 3. Bring the link up (`sudo ip link set enp7s0f3u1i1 up`)
 
+## macOS
+1. `telnet 169.254.1.1`
+1. There is no step 3!
+
 ## Telnet
 
 Once you're properly connected, open a console/command prompt and type `telnet 169.254.1.1`. When prompted enter `root` as the user, and you're in. All of this should work while using the device, and does not require you to be in the menu.
