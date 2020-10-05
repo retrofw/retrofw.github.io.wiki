@@ -72,7 +72,7 @@ Download | System | Dev / Port by
 [gngeo](https://github.com/jbanes/gngeo/releases/latest) | NeoGeo ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true)| [@jbanes](https://github.com/jbanes/gngeo) 
 [gpsp](https://github.com/retrofw/gpsp/releases/download/latest/gpsp.ipk) | Game Boy Advance | [@pingflood](https://github.com/retrofw/gpsp) 
 [gambatte](https://github.com/bardeci/dot-matrix-simulator/releases/latest) | Game Boy / Game Boy Color | [@hi-ban](https://github.com/bardeci/dot-matrix-simulator) 
-[handy](https://github.com/retrofw/handy/releases/download/latest/handy.ipk) | Atari Lynx | [@gameblabla](https://github.com/gameblabla) 
+[handy](https://github.com/retrofw/handy/releases/latest/download/handy320.opk) | Atari Lynx | [@gameblabla](https://github.com/gameblabla) 
 [jzintv](https://github.com/retrofw/jzintv/releases/download/latest/jzintv.ipk) | Intellivision | [@pingflood](https://github.com/retrofw/jzintv) 
 [mame4all](https://gitlab.com/bopbopbopbop/mame4all-rs97/-/tags) | MAME / Arcade | [@bopbopbopbop](https://gitlab.com/bopbopbopbop/mame4all-rs97) 
 [midpath](https://github.com/jbanes/midpath/releases/latest/download/midpath.opk) | MIDPath - Java J2ME | [@jbanes](https://github.com/jbanes/midpath)
