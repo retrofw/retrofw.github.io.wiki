@@ -70,7 +70,7 @@ Download | System | Dev / Port by
 [fbasdl](https://github.com/retrofw/fba-sdl/releases/download/latest/fbasdl.ipk) | FB Alpha - Arcade and Console - GCW0 version | [@pingflood](https://github.com/retrofw/fba-sdl)
 [fceux](https://github.com/retrofw/fceux/releases/latest/download/fceux.opk) | NES | [@pingflood](https://github.com/retrofw/fceux) 
 [gngeo](https://github.com/jbanes/gngeo/releases/latest) | NeoGeo ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true)| [@jbanes](https://github.com/jbanes/gngeo) 
-[gpsp](https://github.com/retrofw/gpsp/releases/download/latest/gpsp.ipk) | Game Boy Advance | [@pingflood](https://github.com/retrofw/gpsp) 
+~~[gpsp](https://github.com/retrofw/gpsp/releases/download/latest/gpsp.ipk)~~ | ~~Game Boy Advance~~ (deprecated in favor of regba) | [@pingflood](https://github.com/retrofw/gpsp) 
 [gambatte](https://github.com/bardeci/dot-matrix-simulator/releases/latest) | Game Boy / Game Boy Color | [@hi-ban](https://github.com/bardeci/dot-matrix-simulator) 
 [handy](https://github.com/retrofw/handy/releases/latest/download/handy320.opk) | Atari Lynx | [@gameblabla](https://github.com/gameblabla) 
 [jzintv](https://github.com/retrofw/jzintv/releases/download/latest/jzintv.ipk) | Intellivision | [@pingflood](https://github.com/retrofw/jzintv) 
