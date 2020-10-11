@@ -79,7 +79,7 @@ Download | System | Dev / Port by
 [neo4all](https://github.com/retrofw/neo4all/releases/latest/download/neo4all.opk) | NeoGeo CD | [@pingflood](https://github.com/retrofw/neo4all) 
 [openbor](https://github.com/Poligraf/openbor_retrofw_6391/releases/tag/2) | Open BOR | [@Poligraf](https://github.com/Poligraf/openbor_retrofw_6391) 
 [oswan](https://github.com/retrofw/oswan/releases/download/latest/oswan.ipk) | WonderSwan | [@gameblabla](https://github.com/gameblabla) 
-[pcsx4all](https://github.com/retrofw/pcsx4all/releases/latest/download/pcsx4all.opk) | Playstation (PSOne) | [@pingflood](https://github.com/retrofw/pcsx4all) 
+[pcsx4all](https://github.com/koszanski/pcsx4all/releases/latest/download/pcsx4all.opk) | Playstation (PSOne) | [@koszanski](https://github.com/koszanski/pcsx4all) 
 [picodrive](https://github.com/retrofw/picodrive/releases/latest/download/picodrive.opk) <a href="https://github.com/retrofw/retrofw.github.io/wiki/RetroArcade-Mini#picodrive">![Partial RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad-half24px.png?raw=true)</a>| Mega Drive / Sega CD / Sega 32X | [@pingflood](https://github.com/retrofw/picodrive) 
 [pocketsnes](https://github.com/retrofw/pocketsnes/releases/latest/download/pocketsnes.opk) | Super NES ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@pingflood](https://github.com/retrofw/pocketsnes) 
 [pokemini](https://github.com/retrofw/pokemini/releases/download/latest/pokemini.ipk) | PokéMini | [@pingflood](https://github.com/retrofw/pokemini) 
