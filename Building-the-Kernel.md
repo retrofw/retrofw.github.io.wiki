@@ -13,9 +13,25 @@ These packages can typically be installed using a local packaging tool such as `
 
 # Build Options
 
+There are two separate options for building RetroFW; automatic and manual. The automatic method is very simple and provides a toolchain for getting to writable SD Card images in a single command. This method is recommended for casual developers. The scripts can still be useful if you're interested in serious kernel development work. However, serious kernel developers would be recommended to learn more about the build process by learning the manual method.
+
 ## Automatic
 
-[TBD]
+Download the RetroFW Kernel Tools and install. Then run the `dist-all.sh` script to build all supported versions of the kernel. For example:
+
+`cd /opt`
+
+`curl -L -o retrofw-kernel-tools.tar.bz2 https://github.com/retrofw/kernel/releases/download/tools/retrofw-kernel-tools.tar.bz2`
+
+`tar -xjf retrofw-kernel-tools.tar.bz2`
+
+`cd retrofw-kernel-tools`
+
+`./dist-all.sh`
+
+You may need to run as root in order to modify your `/opt` directory.
+
+The package contains a `readme.txt` file with a full explanation of all the tools available. The kernel sources will be installed to `/opt/retrofw-kernel/kernel` where they can be modified.
 
 ## Manual
 
