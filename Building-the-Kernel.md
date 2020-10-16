@@ -23,11 +23,13 @@ These packages can typically be installed using a local packaging tool such as `
 
 `curl -L -o /tmp/mipseltools-gcc412-glibc261.tar.bz2 https://github.com/retrofw/kernel/releases/download/tools/mipseltools-gcc412-glibc261.tar.bz2`
 
-2. Extract the toolchain from the **root directory** of your Linux system. e.g.
+2. Extract the toolchain from the **root directory** of your Linux system. Make sure you add the toolchain to your PATH so the kernel build can find the compiler. e.g.
 
 `cd /`
 
 `tar -xjf /tmp/mipseltools-gcc412-glibc261.tar.bz2`
+
+`export PATH="/opt/mipseltools-gcc412-glibc261/bin:$PATH"`
 
 3. Create a directory in which you want to work with the kernel. e.g.
 
