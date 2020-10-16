@@ -57,3 +57,10 @@ These packages can typically be installed using a local packaging tool such as `
 
 `make ARCH=mips CROSS_COMPILE=mipsel-linux- uImage`
 
+8. Congratulations! You've just built your very own kernel! You will find the kernel image under `arch/mips/boot/uImage`. To use this kernel, you will need to integrate it with a boot disk. Copy the `uImage` file to a convenient location and obtain a `RetroFW.img` file by downloading and extracting a recent RetroFW release. You can then use the `dd` command to install your kernel into the image:
+
+`dd if=uImage of=RetroFW.img bs=1M seek=4194304 conv=notrunc iflag=skip_bytes oflag=seek_bytes`
+
+`sync`
+
+You can then write the `RetroFW.img` file to an SD Card using a tool like [balenaEtcher](https://www.balena.io/etcher/). Pop the card into your device, and enjoy your new kernel!
