@@ -3,7 +3,6 @@
 * [[Install Firmware]]
 * [[Emulators and Apps]]
 * [Bug Reporting](https://github.com/retrofw/firmware/issues)
-* [[Making Games]]
 * [[USB Networking]]
 * [[Button mapping and combos]]
 * [Changelog](https://retrofw.github.io/CHANGELOG)
@@ -31,6 +30,10 @@
 
 **Themes**
 * [[Fontixel]]
+
+**Development**
+* [[Making Games]]
+* [[Building the Kernel]]
 
 **Modding**
 * [[LDK Screen Upgrade]]
