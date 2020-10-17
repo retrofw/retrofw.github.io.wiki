@@ -15,6 +15,8 @@ In order to build the kernel, you will need a reasonably modern x86-based Linux 
 
 These packages can typically be installed using a local packaging tool such as `apt-get` or `yum`. Check the documentation for your OS for more information.
 
+Note that the automatic method below is able to automatically add requirements on Ubuntu systems. For that reason, Ubuntu is generally recommended for the build.
+
 # Build Options
 
 There are two separate options for building RetroFW; automatic and manual. The automatic method is very simple and provides a toolchain for getting to writable SD Card images in a single command. This method is recommended for casual developers. The scripts can still be useful if you're interested in serious kernel development work. However, serious kernel developers would be recommended to learn more about the build process by learning the manual method.
