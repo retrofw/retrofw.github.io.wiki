@@ -7,7 +7,11 @@ In order to build the kernel, you will need a reasonably modern x86-based Linux 
 * bzip2
 * curl
 * git
+* make
+* gcc
 * tar
+* u-boot-tools
+* 32-bit Linux libraries
 
 These packages can typically be installed using a local packaging tool such as `apt-get` or `yum`. Check the documentation for your OS for more information.
 
