@@ -1,6 +1,6 @@
 ## Key combos
 
-RetroFW | xmame 2.0
+RetroFW | XMAME 2.0
 :-------------:|:----------:|
 Select + R     | Add credits
 Select + L     | Start
