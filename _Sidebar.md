@@ -13,6 +13,7 @@
   * [[FBA GCW0]]
   * [[GnGeo]]
   * [[MAME4ALL]]
+  * [[xmame 2.0]]
 * GameBoy
   * [[GamBatte]]
   * [[OhBoy]]
