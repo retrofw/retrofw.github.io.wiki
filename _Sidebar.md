@@ -32,6 +32,7 @@
 * [[Fontixel]]
 
 **Development**
+* [[Configuring a Toolchain]]
 * [[Making Games]]
 * [[Building the Kernel]]
 
