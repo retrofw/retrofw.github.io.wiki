@@ -90,32 +90,4 @@ The package contains a `readme.txt` file with a full explanation of all the tool
 
 You can then write the `RetroFW.img` file to an SD Card using a tool like [balenaEtcher](https://www.balena.io/etcher/). Pop the card into your device, and enjoy your new kernel!
 
-Note that the RetroFW.img file you obtain must contain the appropriate U-Boot for your system in order to boot. To overcome this, you will need to build your own U-Boot.
-
-### Building U-Boot
-
-1. Make sure you've followed steps 1 to 3 for compiling the kernel
-
-2. Clone U-Boot from GitHub into your new working directory. e.g.
-
-`cd /opt/retrofw-kernel`
-
-`git clone https://github.com/retrofw/uboot`
-
-3. Clean the U-Boot project and build for the device you're targeting. For ease of use, the project uses the same configuration names as the kernel. The following instructions use the 5B (i.e. IPS) model for the example. Replace the 5B with the appropriate screen/cpu combination for your device.
-
-`cd /opt/retrofw-kernel/uboot`
-
-`make distclean`
-
-`make RetroFW_5B_defconfig`
-
-`make all`
-
-4. The build process outputs several `.bin` files. The one we're interested in is `u-boot-msc.bin`. This needs to be written to the start of the boot image. 
-
-`dd if=u-boot-msc.bin of=RetroFW.img conv=notrunc bs=512 seek=1`
-
-`sync`
-
-You can then write the `RetroFW.img` file to an SD Card using a tool like [balenaEtcher](https://www.balena.io/etcher/). Pop the card into your device, and enjoy your new build!
+Note that the RetroFW.img file you obtain must contain the appropriate U-Boot for your system in order to boot. To overcome this, you will need to build your own U-Boot (check the [[Building U-Boot]] page).
