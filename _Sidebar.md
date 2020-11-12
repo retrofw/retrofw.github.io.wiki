@@ -35,6 +35,10 @@
 **Development**
 * [[Configuring a Toolchain]]
 * [[Making Games]]
+* [[How to build IPK packages]]
+* [[How to build OPK packages]]
+* [[Supporting Game Controllers]]
+* [[GitHub Development Flow]]
 * [[Building the Kernel]]
 
 **Modding**
