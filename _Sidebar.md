@@ -40,6 +40,7 @@
 * [[Supporting Game Controllers]]
 * [[GitHub Development Flow]]
 * [[Building the Kernel]]
+* [[Building U-Boot]]
 
 **Modding**
 * [[LDK Screen Upgrade]]
