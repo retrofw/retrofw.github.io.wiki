@@ -330,43 +330,7 @@ Just change the path to match your install directory and include this option in 
 
 
 ## Autoconf suggestions
-Autoconf is a tool which ideally should produce shell scripts to create a suitable `Makefile`.
 
-We are assuming that you have installed the toolchain in `/opt/rs97tools` in the scenario below.
-
-Autoconf has a couple of important components
-1) Specifying the host machine. As we are using linux above this would be `--host=i686-pc-linux-gnu` 
-
-2) Specifying the target. In this case this would be `mipsel-linux`
-
-3) Specifying the `--prefix`. This will specify where the `make install` will write the required files. For cross compiling games, this is usually a good idea, as otherwise the files will be installed to  `/usr/local`  or somewhere where you will find it difficult to find.
-
-4) Specifying the `CFLAGS` and `LDFLAGS` location. Using the example above this will make it `CFLAGS="-I/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/include/" LDFLAGS="-L/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/lib/"`
-
-5) Specifying the right compilers/linkers.
-
-If we use the case above, our toolchain is located in `/opt/rs97tools` - So location will be as follows
-
-```
-AS = /opt/rs97tools/bin/mipsel-linux-as
-CC = /opt/rs97tools/bin/mipsel-linux-cc
-CXX = /opt/rs97tools/bin/mipsel-linux-g++
-LD = /opt/rs97tools/bin/mipsel-linux-ld
-```
-
-This makes our configure script quite long, but hopefully verbose and will cover most cases. Please note optional flags such as `--disable-shared --enable-static` are also available, but they depend on the library/application being compiled.
-
-Go to the aplication where the `configure` file is located and type the following command to prepare files for installation in location `/mnt`
-
-```
-AS=/opt/rs97tools/bin/mipsel-linux-as CC=/opt/rs97tools/bin/mipsel-linux-cc CXX=/opt/rs97tools/bin/mipsel-linux-g++ LD=/opt/rs97tools/bin/mipsel-linux-ld ./configure --prefix=/mnt  --host=i686-pc-linux-gnu --target=mipsel-linux CFLAGS="-I/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/include/" LDFLAGS="-L/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/lib/"
-``` 
-
-6) Type `make` and pray.
-7) If the make succeeds type `make install`. This will install the application in `/mnt` as that is the `--prefix` we used in the command above.
-
-
-Please note that some games do not use the `--prefix` flag, so they might not install there.
 
 ## CMAKE
 
