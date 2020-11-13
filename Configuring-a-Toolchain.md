@@ -370,14 +370,12 @@ Please note: I have included an optional TREMOR flag, because I have had one occ
 Please note that some games do not use the `-DCMAKE_INSTALL_PREFIX=/mnt` flag, so they might not install there.
 
 
-## Autoconf suggestions
-
-Autoconf is a tool which ideally should produce shell scripts to create a suitable `Makefile`.
+## Config file suggestions
 
 
 We are assuming that you have installed the toolchain in `/opt/rs97tools` in the scenario below.
 
-Autoconf has a couple of important components
+Configure has a couple of important flags mianly
 1) Specifying the host machine. As we are using linux above this would be `--host=i686-pc-linux-gnu` 
 
 2) Specifying the target. In this case this would be `mipsel-linux`
