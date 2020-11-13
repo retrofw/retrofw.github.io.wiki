@@ -366,7 +366,7 @@ AS=/opt/rs97tools/bin/mipsel-linux-as CC=/opt/rs97tools/bin/mipsel-linux-cc CXX=
 7) If the make succeeds type `make install`. This will install the application in `/mnt` as that is the `--prefix` we used in the command above.
 
 
-Please note: that some games do not use the `--prefix` flag, so they might not install there.
+Please note that some games do not use the `--prefix` flag, so they might not install there.
 
 ## CMAKE
 
@@ -406,6 +406,6 @@ Please note: I have included an optional TREMOR flag, because I have had one occ
 
 7)If the make succeeds type `make install`. This will install the application in `/mnt` as that is the folder we specified with with `-DCMAKE_INSTALL_PREFIX=/mnt` 
 
-Please note: that some games do not use the `-DCMAKE_INSTALL_PREFIX=/mnt` flag, so they might not install there.
+Please note that some games do not use the `-DCMAKE_INSTALL_PREFIX=/mnt` flag, so they might not install there.
 
 ## If you finished reading this. Just remember that someone spend their Friday/Saturday nights writing this for your education, instead of going out for beers.
