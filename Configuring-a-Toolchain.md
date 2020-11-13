@@ -356,7 +356,7 @@ LD = /opt/rs97tools/bin/mipsel-linux-ld
 
 This makes our configure script quite long, but hopefully verbose and will cover most cases. Please note optional flags such as `--disable-shared --enable-static` are also available, but they depend on the library/application being compiled.
 
-Go to the aplication where the `configure` file is located and typing the following command will prepare files for installation in location `/mnt`
+Go to the aplication where the `configure` file is located and type the following command to prepare files for installation in location `/mnt`
 
 `AS=/opt/rs97tools/bin/mipsel-linux-as CC=/opt/rs97tools/bin/mipsel-linux-cc CXX=/opt/rs97tools/bin/mipsel-linux-g++ LD=/opt/rs97tools/bin/mipsel-linux-ld ./configure --prefix=/mnt  --host=i686-pc-linux-gnu --target=mipsel-linux CFLAGS="-I/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/include/" LDFLAGS="-L/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/lib/"` 
 
@@ -370,7 +370,9 @@ Cmake looks confusing at first glance, but it is truly one of the easiest tools 
 Cmake has a file called `CMakeLists.txt` which contains all the important dependencies for that application and handles all the complexity of cross compiling for you. There is also another very important file located at `/opt/rs97tools/usr/share/buildroot/toolchainfile.cmake` which tells your computer that you are planning on cross compiling this application. This handles all the hard stuff for you.
 
 To compile with CMAKE we will need to:
-1) Download the source of the application you want to compile and go to the location where `CMakeLists.txt` is located. For example lets say the source of the application and the `CMakeLists.txt` file is located in `/home/homePC/game`. Location and cmake build instructions can vary among different applications/games during compiling, but building the source in a separate folder is always considered good practice.
+1) Download the source of the application you want to compile and go to the location where `CMakeLists.txt` is located. For example lets say the source of the application and the `CMakeLists.txt` file is located in `/home/homePC/game`. 
+
+Please note: Location and cmake build instructions can vary among different applications/games during compiling, but building the source in a separate folder is always considered good practice.
 
 2) Type `mkdir build`. This will create a `build` directory, which will be used during compiling. 
 
@@ -378,7 +380,7 @@ To compile with CMAKE we will need to:
 
 4) In the `build` directory type `cmake ..  -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=/opt/rs97tools/usr/share/buildroot/toolchainfile.cmake -DCMAKE_C_FLAGS_RELEASE="-O3 -DDINGOO -DNDEBUG -I/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/include/" -DCMAKE_CXX_FLAGS_RELEASE="-O3 -DNDEBUG -DDINGOO -I/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/include/" -DBUILD_TARGET=DINGOO -DTREMOR_INCLUDE_DIR="-I/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/include/" -DCMAKE_INSTALL_PREFIX=/mnt` 
 
-If you have linux with a graphical interface installed you can even open up a cross compiling GUI. This has all the flags available for you to tick and edit in a GUI for that application/game. If you do not have linux with a graphical interface install, you will have to refer to each of the games/applications installation guides to find all the available options, as all of them are slightly different.
+If you have a graphical interface installed you can even open up a cmake cross compiling GUI. This has all the flags available for you to tick and edit in a GUI for that application/game. If you do not have a graphical interface installed, you will have to refer to each of the games/applications installation guides to find all the available options, as all of them are slightly different.
 
 
  The command to open up the gui would be
@@ -386,8 +388,12 @@ If you have linux with a graphical interface installed you can even open up a cr
 
 The command above will specify that you want to create a `Release` and will try not include any debugging information with the `-DNDEBUG` flag. It will also specify that you are building for the DINGOO platform (Opendingux and retrofw) and will try to install the game in `/mnt`.
 
-Please note: I have included an optional TREMOR flag, because I have had one occasion where a bug in the `CMakeLists.txt` caused some of the audio to be `Vorbis` and some with `tremor` causing some really funky problems. **This is unlikely to be needed.**
+Please note: I have included an optional TREMOR flag, because I have had one occasion where a bug in the `CMakeLists.txt` caused some of the audio to be `Vorbis` and some with `tremor` causing some really weird problems. **This is unlikely to be needed.**
 
 5) Now that you have used the GUI or edited the flags and are happy, observe that a `make` file was made in the `/home/homePC/game/build` folder as well as `CMakeCache.txt`. The `CMakeCache.txt` can be edited with `cmake-gui` or `cmake` to create new variations of the `make` file with different build flags, making it very versatile.
-6) Type `make` and then `make install`. To install the game in `/mnt`.
+
+6) Type `make` and then `make install`. To install the game in `/mnt`. 
+
+Please note that some games do not use the `-DCMAKE_INSTALL_PREFIX=/mnt` flag, so they might not install there.
+
 7) Enjoy
