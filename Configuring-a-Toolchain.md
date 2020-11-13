@@ -329,9 +329,6 @@ Just change the path to match your install directory and include this option in 
 **Tip:** Creating an IPK package to distribute your application will ensure that the user installs the library to the correct location. See the IPK support section for more details.
 
 
-## Autoconf suggestions
-
-
 ## CMAKE
 
 Cmake looks confusing at first glance, but it is truly one of the easiest tools to start cross compiling after the initial headaches and learning curve. 
@@ -371,5 +368,10 @@ Please note: I have included an optional TREMOR flag, because I have had one occ
 7)If the make succeeds type `make install`. This will install the application in `/mnt` as that is the folder we specified with with `-DCMAKE_INSTALL_PREFIX=/mnt` 
 
 Please note that some games do not use the `-DCMAKE_INSTALL_PREFIX=/mnt` flag, so they might not install there.
+
+
+## Autoconf suggestions
+WIP
+
 
 ## If you finished reading this. Just remember that someone spend their Friday/Saturday nights writing this for your education, instead of going out for beers.
