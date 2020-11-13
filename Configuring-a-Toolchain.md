@@ -365,7 +365,7 @@ Go to the aplication where the `configure` file is located and typing the follow
 
 ## CMAKE
 
-Cmake looks confusing at first glance, but it is truly one of the easiest tools to get cross compiling easily after the initial headaches and learning curve. 
+Cmake looks confusing at first glance, but it is truly one of the easiest tools to start cross compiling after the initial headaches and learning curve. 
 
 Cmake has a file called `CMakeLists.txt` which contains all the important dependencies for that application and handles all the complexity of cross compiling for you. There is also another very important file located at `/opt/rs97tools/usr/share/buildroot/toolchainfile.cmake` which tells your computer that you are planning on cross compiling this application. This handles all the hard stuff for you.
 
