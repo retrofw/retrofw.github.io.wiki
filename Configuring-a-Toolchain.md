@@ -339,7 +339,7 @@ Autoconf has a couple of important components
 
 2) Specifying the target. In this case this would be `mipsel-linux`
 
-3) Specifying the `--prefix`. This will specify where the `make install` will write the required files. For cross compiling games, this is usually a good idea, as otherwise the files will be installed to  `/usr/local'  or somewhere where you will find it difficult to find.
+3) Specifying the `--prefix`. This will specify where the `make install` will write the required files. For cross compiling games, this is usually a good idea, as otherwise the files will be installed to  `/usr/local`  or somewhere where you will find it difficult to find.
 
 4) Specifying the `CFLAGS` and `LDFLAGS` location. Using the example above this will make it `CFLAGS="-I/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/include/" LDFLAGS="-L/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/lib/"`
 
