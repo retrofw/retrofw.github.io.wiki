@@ -356,7 +356,7 @@ LD = /opt/rs97tools/bin/mipsel-linux-ld
 
 This makes our configure script quite long, but hopefully verbose and will cover most cases. Please note optional flags such as `--disable-shared --enable-static` are also available, but they depend on the library/application being compiled.
 
-Go to the aplication where the `configure` file is located and typing the following command will prepare the files to be installed in location `/mnt`
+Go to the aplication where the `configure` file is located and typing the following command will prepare files for installation in location `/mnt`
 
 `AS=/opt/rs97tools/bin/mipsel-linux-as CC=/opt/rs97tools/bin/mipsel-linux-cc CXX=/opt/rs97tools/bin/mipsel-linux-g++ LD=/opt/rs97tools/bin/mipsel-linux-ld ./configure --prefix=/mnt  --host=i686-pc-linux-gnu --target=mipsel-linux CFLAGS="-I/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/include/" LDFLAGS="-L/opt/rs97tools/mipsel-RetroFW-linux-uclibc/sysroot/usr/lib/"` 
 
