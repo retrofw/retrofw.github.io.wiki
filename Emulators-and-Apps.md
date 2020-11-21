@@ -36,7 +36,7 @@ Download | Description | Dev / Port by
 :------:|:------|:------:
 [SimpleMenu](https://github.com/fgl82/simplemenu/releases/) | SDL frontend and launcher | [@fgl82](https://github.com/fgl82/simplemenu)
 [PyMenu](https://github.com/JackD83/PyMenu/releases/latest) | Python frontend and launcher | [@JackD83](https://github.com/JackD83/PyMenu)
-[Commander](https://github.com/retrofw/dinguxcommander/releases/download/latest/commander.ipk) | File manager | [@jbanes](https://github.com/jbanes) 
+[Commander](https://github.com/od-contrib/commander/releases/download/2020-11-18/commander-retrofw.opk) | File manager | [@glebm](https://github.com/od-contrib/commander) 
 [Glutexto](https://github.com/retrofw/glutexto/releases/download/latest/glutexto.ipk) | Text editor | [@jbanes](https://github.com/jbanes) 
 [gnash](https://github.com/retrofw/gnash/releases/download/latest/gnash.ipk) | Gnash | [@gameblabla](https://github.com/gameblabla) 
 [lgpt](https://github.com/retrofw/lgpt/releases/download/latest/lgpt.ipk) | LittleGPTracker | [@gameblabla](https://github.com/gameblabla) 
