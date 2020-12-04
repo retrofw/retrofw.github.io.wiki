@@ -1,6 +1,6 @@
 **General Purpose I/O** pins represent pins on the CPU that can be wired to external devices for device-specific purposes. This page attempts to document how each class of device wires these pins. 
 
-GPIO pins on the JZ4760 and JZ4770 processors are broken into 5 different banks of pins known as "Ports". These are lettered A through E, but are addressed in code as 0 through 4. 
+GPIO pins on the JZ4760 and JZ4770 processors are broken into 6 different banks of pins known as "Ports". These are lettered A through F, but are addressed in software as 0 through 5. 
 
 ```
 GPIO Port A = 0
