@@ -141,7 +141,7 @@ GPIO Port E = 4
 |  8   | scc_data   |       |        |          |
 |  9   | scc_clk    |       |        |          |
 |  10  | pwm6       |       |        |          |
-|  11  | pwm7       |       |        |          |
+|  11  | pwm7       | LCD_SCL |        |          |
 |  12  | uart3_rxd  |       |        |          |
 |  13  | lrclk0     |       |        |          |
 |  14  | -          |       |        |          |
@@ -166,13 +166,13 @@ GPIO Port E = 4
 
 ## GPIO Port E
 
-| Pin  | Identifier | RS-97 | RG-350 | PAP KIII |
-| ---: | ---------: | ----- | ------ | -------- |
-|  0   | pwm0       | ???   | ???    | ???      |
-|  1   | pwm1       |       |        |          |
-|  2   | pwm2       |       |        |          |
-|  3   | pwm3       |       |        |          |
-|  4   | pwm4       |       |        |          |
+| Pin  | Identifier | RS-97   | RG-350  | PAP KIII |
+| ---: | ---------: | ------- | ------- | -------- |
+|  0   | pwm0       | LCD_CS  |         |          |
+|  1   | pwm1       |         |         |          |
+|  2   | pwm2       | LCD_SDA | LCD_RET |          |
+|  3   | pwm3       |         |         |          |
+|  4   | pwm4       | LCD_RET | Rumble  |          |
 |  5   | pwm5       |       |        |          |
 |  6   | aic0_sdati |       |        |          |
 |  7   | aic0_sdato |       |        |          |
@@ -183,9 +183,9 @@ GPIO Port E = 4
 |  12  | sdato2     |       |        |          |
 |  13  | sdato3     |       |        |          |
 |  14  | ssi0_dr    |       |        |          |
-|  15  | ssi0_clk   |       |        |          |
-|  16  | ssi0_ce0   |       |        |          |
-|  17  | ssi0_dt    |       |        |          |
+|  15  | ssi0_clk   |       | LCD_SCL |          |
+|  16  | ssi0_ce0   |       | LCD_CS  |          |
+|  17  | ssi0_dt    |       | LCD_SDA |          |
 |  18  | ssi0_ce1   |       |        |          |
 |  19  | ssi0_gpc   |       |        |          |
 |  20  | msc0_d0    |       |        |          |
