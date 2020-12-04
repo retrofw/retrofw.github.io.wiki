@@ -10,6 +10,8 @@ GPIO Port D = 3
 GPIO Port E = 4
 ```
 
+(**Note:** Port F also exists with more pins available on the JZ4770 than the JZ4760. However, these are currently believed to be unused.)
+
 ## GPIO Port A
 
 | Pin  | Identifier | RS-97 | RG-350 | PAP KIII |
