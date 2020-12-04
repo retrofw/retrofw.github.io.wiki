@@ -1,4 +1,14 @@
+**General Purpose I/O** pins represent pins on the CPU that can be wired to external devices for device-specific purposes. This page attempts to document how each class of device wires these pins. 
 
+GPIO pins on the JZ4760 and JZ4770 processors are broken into 5 different banks of pins known as "Ports". These are lettered A through E, but are addressed in code as 0 through 4. 
+
+```
+GPIO Port A = 0
+GPIO Port B = 1
+GPIO Port C = 2
+GPIO Port D = 3
+GPIO Port E = 4
+```
 
 ## GPIO Port A
 
@@ -33,47 +43,47 @@
 |  26  | cs6        |       |        |          |
 |  27  | wait       |       |        |          |
 |  28  | dreq0      |       |        |          |
-|  29  | <n/a>      |       |        |          |
-|  30  | xyz        |       |        |          |
-|  31  | xyz        |       |        |          |
+|  29  | dack0      |       |        |          |
+|  30  | *<n/a>*    |       |        |          |
+|  31  | *<n/a>*    |       |        |          |
 
 
 ## GPIO Port B
 
 | Pin  | Identifier | RS-97 | RG-350 | PAP KIII |
 | ---: | ---------: | ----- | ------ | -------- |
-|  0   | xyz        | ???   | ???    | ???      |
-|  1   | xyz        |       |        |          |
-|  2   | xyz        |       |        |          |
-|  3   | xyz        |       |        |          |
-|  4   | xyz        |       |        |          |
-|  5   | xyz        |       |        |          |
-|  6   | xyz        |       |        |          |
-|  7   | xyz        |       |        |          |
-|  8   | xyz        |       |        |          |
-|  9   | xyz        |       |        |          |
-|  10  | xyz        |       |        |          |
-|  11  | xyz        |       |        |          |
-|  12  | xyz        |       |        |          |
-|  13  | xyz        |       |        |          |
-|  14  | xyz        |       |        |          |
-|  15  | xyz        |       |        |          |
-|  16  | xyz        |       |        |          |
-|  17  | xyz        |       |        |          |
-|  18  | xyz        |       |        |          |
-|  19  | xyz        |       |        |          |
-|  20  | xyz        |       |        |          |
-|  21  | xyz        |       |        |          |
-|  22  | xyz        |       |        |          |
-|  23  | xyz        |       |        |          |
-|  24  | xyz        |       |        |          |
-|  25  | xyz        |       |        |          |
-|  26  | xyz        |       |        |          |
-|  27  | xyz        |       |        |          |
-|  28  | xyz        |       |        |          |
-|  29  | xyz        |       |        |          |
-|  30  | xyz        |       |        |          |
-|  31  | xyz        |       |        |          |
+|  0   | sa0_cl     | ???   | ???    | ???      |
+|  1   | sa1_al     |       |        |          |
+|  2   | sa2        |       |        |          |
+|  3   | sa3        |       |        |          |
+|  4   | sa4        |       |        |          |
+|  5   | sa5        |       |        |          |
+|  6   | cim_pclk   |       |        |          |
+|  7   | cim_hsyn   |       |        |          |
+|  8   | cim_vsyn   |       |        |          |
+|  9   | cim_mclk   |       |        |          |
+|  10  | cim_d0     |       |        |          |
+|  11  | cim_d1     |       |        |          |
+|  12  | cim_d2     |       |        |          |
+|  13  | cim_d3     |       |        |          |
+|  14  | cim_d4     |       |        |          |
+|  15  | cim_d5     |       |        |          |
+|  16  | cim_d6     |       |        |          |
+|  17  | cim_d7     |       |        |          |
+|  18  | cim_d8     |       |        |          |
+|  19  | cim_d9     |       |        |          |
+|  20  | msc2_d0    |       |        |          |
+|  21  | msc2_d1    |       |        |          |
+|  22  | tsd2       |       |        |          |
+|  23  | tsd3       |       |        |          |
+|  24  | tsd4       |       |        |          |
+|  25  | tsd5       |       |        |          |
+|  26  | tsd6       |       |        |          |
+|  27  | tsd7       |       |        |          |
+|  28  | msc2_clk   |       |        |          |
+|  29  | msc2_cmd   |       |        |          |
+|  30  | msc2_d2    |       |        |          |
+|  31  | msc2_d3    |       |        |          |
 
 
 ## GPIO Port C
