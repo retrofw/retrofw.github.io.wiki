@@ -16,12 +16,12 @@ GPIO Port E = 4
 
 | Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
 | ---: | ---------: | :---- | :----- | :------- |
-|  0   | sd0        | ???   | ???    | ???      |
+|  0   | sd0        |       |        |          |
 |  1   | sd1        |       |        |          |
 |  2   | sd2        |       |        |          |
 |  3   | sd3        |       |        |          |
 |  4   | sd4        |       |        |          |
-|  5   | sd5        |       |        |          |
+|  5   | sd5        | OTG Hotplug    |        |          |
 |  6   | sd6        |       |        |          |
 |  7   | sd7        |       |        |          |
 |  8   | sd8        |       |        |          |
@@ -54,7 +54,7 @@ GPIO Port E = 4
 
 | Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
 | ---: | ---------: | :---- | :----- | :------- |
-|  0   | sa0_cl     | ???   | ???    | ???      |
+|  0   | sa0_cl     |       |        |          |
 |  1   | sa1_al     |       |        |          |
 |  2   | sa2        |       |        |          |
 |  3   | sa3        |       |        |          |
@@ -92,7 +92,7 @@ GPIO Port E = 4
 
 | Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
 | ---: | ---------: | :---- | :----- | :------- |
-|  0   | lcd_b0     | ???   | ???    | ???      |
+|  0   | lcd_b0     |       |        |          |
 |  1   | lcd_b1     |       |        |          |
 |  2   | lcd_b2     |       |        |          |
 |  3   | lcd_b3     |       |        |          |
@@ -120,9 +120,9 @@ GPIO Port E = 4
 |  25  | lcd_r5     |       |        |          |
 |  26  | lcd_r6     |       |        |          |
 |  27  | lcd_r7     |       |        |          |
-|  28  | uart2_rxd  |       |        |          |
+|  28  | uart2_rxd  |       | UART Receive 2    |          |
 |  29  | uart2_cts  |       |        |          |
-|  30  | uart2_txd  |       |        |          |
+|  30  | uart2_txd  |       | UART Transmit 2   |          |
 |  31  | uart2_rts  |       |        |          |
 
 
@@ -130,7 +130,7 @@ GPIO Port E = 4
 
 | Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
 | ---: | ---------: | :---- | :----- | :------- |
-|  0   | pcm0_do    | ???   | ???    | ???      |
+|  0   | pcm0_do    |       |        |          |
 |  1   | pcm0_clk   |       |        |          |
 |  2   | pcm0_syn   |       |        |          |
 |  3   | pcm0_di    |       |        |          |
@@ -198,9 +198,18 @@ GPIO Port E = 4
 |  27  | msc0_d7    |       | Spacebar (X)  |          |
 |  28  | msc0_clk   |       | Left SHIFT (Y)|          |
 |  29  | msc0_cmd   |       | Left CTRL (A) |          |
-|  30  | i2c1_sda   |       | I2C Data 1     |          |
-|  31  | i2c1_sck   |       | I2C Clock 1    |          |
+|  30  | i2c1_sda   |       | I2C Data 1    |          |
+|  31  | i2c1_sck   |       | I2C Clock 1   |          |
 
+
+(Note: Port F, Pin 3 is Headphone Output for the GCW0)
 
 (Note: Port F, Pin 10 is the USB voltage regulator for the GCW0)
+
 (Note: Port F, Pin 16 is the USB OTG for the GCW0)
+
+(Note: Port F, Pin 18 is USB OTG ID for the GCW0)
+
+(Note: Port F, Pin 20 is Speaker Output for the GCW0)
+
+(Note: Port F, Pin 21 is Headphone Detect for the GCW0)
