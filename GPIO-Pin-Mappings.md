@@ -8,9 +8,9 @@ GPIO Port B = 1
 GPIO Port C = 2
 GPIO Port D = 3
 GPIO Port E = 4
+GPIO Port F = 5
 ```
 
-(**Note:** Port F also exists with more pins available on the JZ4770 than the JZ4760. However, these are currently believed to be unused.)
 
 ## GPIO Port A
 
@@ -202,14 +202,31 @@ GPIO Port E = 4
 |  31  | i2c1_sck   |       | I2C Clock 1   |          |
 
 
-(Note: Port F, Pin 3 is Headphone Output for the GCW0)
+## GPIO Port E
 
-(Note: Port F, Pin 10 is the USB voltage regulator for the GCW0)
+| Pin  | Identifier | RS-97      | GCW0          | PAP KIII |
+| ---: | ---------: | :--------- | :------------ | :------- |
+|  0   | uart0_rxd  |            |               |          |
+|  1   | uart0_cts  |            |               |          |
+|  2   | uart0_rts  |            |               |          |
+|  3   | uart0_txd  |            | Headphone Out |          |
+|  4   | mii_txd0   |            |               |          |
+|  5   | mii_txd1   |            |               |          |
+|  6   | mii_txclk  |            |               |          |
+|  7   | mii_rxclk  |            |               |          |
+|  8   | mii_rxer   |            |               |          |
+|  9   | mii_rxdv   |            |               |          |
+|  10  | mii_rxd0   |            | USB voltage regulator |          |
+|  11  | mii_rxd1   |            |               |          |
+|  12  | mii_txen   |            |               |          |
+|  13  | mii_mdc    |            |               |          |
+|  14  | mii_mdio   |            |               |          |
+|  15  | mii_col    |            |               |          |
+|  16  | cim_d10    |            | USB OTG       |          |
+|  17  | cim_d11    |            |               |          |
+|  18  | sysclk     |            | USB OTG ID    |          |
+|  19  | bclk1      |            |               |          |
+|  20  | irclk1     |            | Speaker Out   |          |
+|  21  | aic1_sdati |            | Headphone Detect |          |
+|  22  | aic1_sato  |            |               |          |
 
-(Note: Port F, Pin 16 is the USB OTG for the GCW0)
-
-(Note: Port F, Pin 18 is USB OTG ID for the GCW0)
-
-(Note: Port F, Pin 20 is Speaker Output for the GCW0)
-
-(Note: Port F, Pin 21 is Headphone Detect for the GCW0)
