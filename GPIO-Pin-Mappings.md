@@ -14,7 +14,7 @@ GPIO Port E = 4
 
 ## GPIO Port A
 
-| Pin  | Identifier | RS-97 | RG-350 | PAP KIII |
+| Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
 | ---: | ---------: | ----- | ------ | -------- |
 |  0   | sd0        | ???   | ???    | ???      |
 |  1   | sd1        |       |        |          |
@@ -46,13 +46,13 @@ GPIO Port E = 4
 |  27  | wait       |       |        |          |
 |  28  | dreq0      |       |        |          |
 |  29  | dack0      |       |        |          |
-|  30  | -          |       |        |          |
+|  30  | -          |       | Power Button |          |
 |  31  | -          |       |        |          |
 
 
 ## GPIO Port B
 
-| Pin  | Identifier | RS-97 | RG-350 | PAP KIII |
+| Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
 | ---: | ---------: | ----- | ------ | -------- |
 |  0   | sa0_cl     | ???   | ???    | ???      |
 |  1   | sa1_al     |       |        |          |
@@ -64,18 +64,18 @@ GPIO Port E = 4
 |  7   | cim_hsyn   |       |        |          |
 |  8   | cim_vsyn   |       |        |          |
 |  9   | cim_mclk   |       |        |          |
-|  10  | cim_d0     |       |        |          |
-|  11  | cim_d1     |       |        |          |
-|  12  | cim_d2     |       |        |          |
-|  13  | cim_d3     |       |        |          |
-|  14  | cim_d4     |       |        |          |
-|  15  | cim_d5     |       |        |          |
+|  10  | cim_d0     |       | Tab (L)           |          |
+|  11  | cim_d1     |       | PgDn (R2)         |          |
+|  12  | cim_d2     |       | Volume Up         |          |
+|  13  | cim_d3     |       | Volume Down       |          |
+|  14  | cim_d4     |       | Numpad Slash (L3) |          |
+|  15  | cim_d5     |       | Numpad Period (R3)|          |
 |  16  | cim_d6     |       |        |          |
 |  17  | cim_d7     |       |        |          |
 |  18  | cim_d8     |       |        |          |
 |  19  | cim_d9     |       |        |          |
-|  20  | msc2_d0    |       |        |          |
-|  21  | msc2_d1    |       |        |          |
+|  20  | msc2_d0    |       | PgUp (L2)         |          |
+|  21  | msc2_d1    |       | Enter (Start)     |          |
 |  22  | tsd2       |       |        |          |
 |  23  | tsd3       |       |        |          |
 |  24  | tsd4       |       |        |          |
@@ -90,7 +90,7 @@ GPIO Port E = 4
 
 ## GPIO Port C
 
-| Pin  | Identifier | RS-97 | RG-350 | PAP KIII |
+| Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
 | ---: | ---------: | ----- | ------ | -------- |
 |  0   | lcd_b0     | ???   | ???    | ???      |
 |  1   | lcd_b1     |       |        |          |
@@ -128,7 +128,7 @@ GPIO Port E = 4
 
 ## GPIO Port D
 
-| Pin  | Identifier | RS-97 | RG-350 | PAP KIII |
+| Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
 | ---: | ---------: | ----- | ------ | -------- |
 |  0   | pcm0_do    | ???   | ???    | ???      |
 |  1   | pcm0_clk   |       |        |          |
@@ -141,14 +141,14 @@ GPIO Port E = 4
 |  8   | scc_data   |       |        |          |
 |  9   | scc_clk    |       |        |          |
 |  10  | pwm6       |       |        |          |
-|  11  | pwm7       | LCD_SCL |        |          |
+|  11  | pwm7       | LCD Clock |        |          |
 |  12  | uart3_rxd  |       |        |          |
 |  13  | lrclk0     |       |        |          |
 |  14  | -          |       |        |          |
 |  15  | exclk      |       |        |          |
 |  16  | -          |       |        |          |
 |  17  | -          |       |        |          |
-|  18  | -          |       |        |          |
+|  18  | -          |       | Escape (Select) |          |
 |  19  | -          |       |        |          |
 |  20  | msc1_d0    |       |        |          |
 |  21  | msc1_d1    |       |        |          |
@@ -166,13 +166,13 @@ GPIO Port E = 4
 
 ## GPIO Port E
 
-| Pin  | Identifier | RS-97   | RG-350  | PAP KIII |
+| Pin  | Identifier | RS-97   | GCW0    | PAP KIII |
 | ---: | ---------: | ------- | ------- | -------- |
-|  0   | pwm0       | LCD_CS  |         |          |
-|  1   | pwm1       |         |         |          |
-|  2   | pwm2       | LCD_SDA | LCD_RET |          |
-|  3   | pwm3       |         |         |          |
-|  4   | pwm4       | LCD_RET | Rumble  |          |
+|  0   | pwm0       | LCD Enable |               |          |
+|  1   | pwm1       |            | LCD Backlight |          |
+|  2   | pwm2       | LCD Data   | LCD Reset     |          |
+|  3   | pwm3       |            |               |          |
+|  4   | pwm4       | LCD Reset  | Rumble Motor  |          |
 |  5   | pwm5       |       |        |          |
 |  6   | aic0_sdati |       |        |          |
 |  7   | aic0_sdato |       |        |          |
@@ -183,20 +183,20 @@ GPIO Port E = 4
 |  12  | sdato2     |       |        |          |
 |  13  | sdato3     |       |        |          |
 |  14  | ssi0_dr    |       |        |          |
-|  15  | ssi0_clk   |       | LCD_SCL |          |
-|  16  | ssi0_ce0   |       | LCD_CS  |          |
-|  17  | ssi0_dt    |       | LCD_SDA |          |
+|  15  | ssi0_clk   |       | LCD Clock     |          |
+|  16  | ssi0_ce0   |       | LCD Enable    |          |
+|  17  | ssi0_dt    |       | LCD Data      |          |
 |  18  | ssi0_ce1   |       |        |          |
 |  19  | ssi0_gpc   |       |        |          |
-|  20  | msc0_d0    |       |        |          |
-|  21  | msc0_d1    |       |        |          |
+|  20  | msc0_d0    |       | Left ALT (B)  |          |
+|  21  | msc0_d1    |       | Button Up     |          |
 |  22  | msc0_d2    |       |        |          |
-|  23  | msc0_d3    |       |        |          |
-|  24  | msc0_d4    |       |        |          |
-|  25  | msc0_d5    |       |        |          |
-|  26  | msc0_d6    |       |        |          |
-|  27  | msc0_d7    |       |        |          |
-|  28  | msc0_clk   |       |        |          |
-|  29  | msc0_cmd   |       |        |          |
+|  23  | msc0_d3    |       | Button Left   |          |
+|  24  | msc0_d4    |       | Button Right  |          |
+|  25  | msc0_d5    |       | Button Down   |          |
+|  26  | msc0_d6    |       | Backspace (R) |          |
+|  27  | msc0_d7    |       | Spacebar (X)  |          |
+|  28  | msc0_clk   |       | Left SHIFT (Y)|          |
+|  29  | msc0_cmd   |       | Left CTRL (A) |          |
 |  30  | i2c1_sda   |       |        |          |
 |  31  | i2c1_sck   |       |        |          |
