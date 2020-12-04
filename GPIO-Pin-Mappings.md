@@ -21,7 +21,7 @@ GPIO Port F = 5
 |  2   | sd2        |       |        |          |
 |  3   | sd3        |       |        |          |
 |  4   | sd4        |       |        |          |
-|  5   | sd5        | OTG Hotplug    |        |          |
+|  5   | sd5        |       | OTG Hotplug  |          |
 |  6   | sd6        |       |        |          |
 |  7   | sd7        |       |        |          |
 |  8   | sd8        |       |        |          |
