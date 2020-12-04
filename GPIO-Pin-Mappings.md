@@ -15,7 +15,7 @@ GPIO Port E = 4
 ## GPIO Port A
 
 | Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
-| ---: | ---------: | ----- | ------ | -------- |
+| ---: | ---------: | :---- | :----- | :------- |
 |  0   | sd0        | ???   | ???    | ???      |
 |  1   | sd1        |       |        |          |
 |  2   | sd2        |       |        |          |
@@ -53,7 +53,7 @@ GPIO Port E = 4
 ## GPIO Port B
 
 | Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
-| ---: | ---------: | ----- | ------ | -------- |
+| ---: | ---------: | :---- | :----- | :------- |
 |  0   | sa0_cl     | ???   | ???    | ???      |
 |  1   | sa1_al     |       |        |          |
 |  2   | sa2        |       |        |          |
@@ -91,7 +91,7 @@ GPIO Port E = 4
 ## GPIO Port C
 
 | Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
-| ---: | ---------: | ----- | ------ | -------- |
+| ---: | ---------: | :---- | :----- | :------- |
 |  0   | lcd_b0     | ???   | ???    | ???      |
 |  1   | lcd_b1     |       |        |          |
 |  2   | lcd_b2     |       |        |          |
@@ -129,7 +129,7 @@ GPIO Port E = 4
 ## GPIO Port D
 
 | Pin  | Identifier | RS-97 | GCW0   | PAP KIII |
-| ---: | ---------: | ----- | ------ | -------- |
+| ---: | ---------: | :---- | :----- | :------- |
 |  0   | pcm0_do    | ???   | ???    | ???      |
 |  1   | pcm0_clk   |       |        |          |
 |  2   | pcm0_syn   |       |        |          |
@@ -166,8 +166,8 @@ GPIO Port E = 4
 
 ## GPIO Port E
 
-| Pin  | Identifier | RS-97   | GCW0    | PAP KIII |
-| ---: | ---------: | ------- | ------- | -------- |
+| Pin  | Identifier | RS-97      | GCW0          | PAP KIII |
+| ---: | ---------: | :--------- | :------------ | :------- |
 |  0   | pwm0       | LCD Enable |               |          |
 |  1   | pwm1       |            | LCD Backlight |          |
 |  2   | pwm2       | LCD Data   | LCD Reset     |          |
