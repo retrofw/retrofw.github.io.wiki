@@ -59,7 +59,7 @@ GPIO Port E = 4
 |  2   | sa2        |       |        |          |
 |  3   | sa3        |       |        |          |
 |  4   | sa4        |       |        |          |
-|  5   | sa5        |       |        |          |
+|  5   | sa5        |       | USB Charger       |          |
 |  6   | cim_pclk   |       |        |          |
 |  7   | cim_hsyn   |       |        |          |
 |  8   | cim_vsyn   |       |        |          |
@@ -84,7 +84,7 @@ GPIO Port E = 4
 |  27  | tsd7       |       |        |          |
 |  28  | msc2_clk   |       |        |          |
 |  29  | msc2_cmd   |       |        |          |
-|  30  | msc2_d2    |       |        |          |
+|  30  | msc2_d2    |       | Power LED         |          |
 |  31  | msc2_d3    |       |        |          |
 
 
@@ -134,10 +134,10 @@ GPIO Port E = 4
 |  1   | pcm0_clk   |       |        |          |
 |  2   | pcm0_syn   |       |        |          |
 |  3   | pcm0_di    |       |        |          |
-|  4   | ps2_mclk   |       |        |          |
-|  5   | ps2_mdata  |       |        |          |
-|  6   | ps2_kclk   |       |        |          |
-|  7   | ps2_kdata  |       |        |          |
+|  4   | ps2_mclk   |       | I2C Clock 3|          |
+|  5   | ps2_mdata  |       | I2C Data 3 |          |
+|  6   | ps2_kclk   |       | I2C Data 4 |          |
+|  7   | ps2_kdata  |       | I2C Clock 4|          |
 |  8   | scc_data   |       |        |          |
 |  9   | scc_clk    |       |        |          |
 |  10  | pwm6       |       |        |          |
@@ -160,8 +160,8 @@ GPIO Port E = 4
 |  27  | uart1_cts  |       |        |          |
 |  28  | uart1_txd  |       |        |          |
 |  29  | uart1_rts  |       |        |          |
-|  30  | i2c0_sda   |       |        |          |
-|  31  | i2c0_sck   |       |        |          |
+|  30  | i2c0_sda   |       | I2C Data 0      |          |
+|  31  | i2c0_sck   |       | I2C Clock 0     |          |
 
 
 ## GPIO Port E
@@ -198,5 +198,9 @@ GPIO Port E = 4
 |  27  | msc0_d7    |       | Spacebar (X)  |          |
 |  28  | msc0_clk   |       | Left SHIFT (Y)|          |
 |  29  | msc0_cmd   |       | Left CTRL (A) |          |
-|  30  | i2c1_sda   |       |        |          |
-|  31  | i2c1_sck   |       |        |          |
+|  30  | i2c1_sda   |       | I2C Data 1     |          |
+|  31  | i2c1_sck   |       | I2C Clock 1    |          |
+
+
+(Note: Port F, Pin 10 is the USB voltage regulator for the GCW0)
+(Note: Port F, Pin 16 is the USB OTG for the GCW0)
