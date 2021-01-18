@@ -41,4 +41,4 @@ And the devices according to the firmware type:
 | Type 2B        | JZ4760B | INNOLUX EJ030NA-09B 320x480     | Retro Game v2.1 B, Retro Game v3.0 B, LDK (Square), Retro Game 300 |
 | Type 3B        | JZ4760B | LianKeWeiYe LKWY030A01 320x480  | Retro Game v3.0 B, Retro Game Plus (60Hz), Retro Game 300          |
 | Type 4B        | JZ4760B | Samsung LTP400WQF02 480x272     | Retro Arcade 4.3v1.3                                               |
-| Type 5B        | JZ4760B | Tony's custom Sharp IPS 320x480 | Retro Game Plus Anniversary Edition, RG300 IPS, Retro Game+ IPS    |
+| Type 5B        | JZ4760B | ABT Y030XX067A IPS 320x480 | Retro Game Plus Anniversary Edition, RG300 IPS, Retro Game+ IPS    |
