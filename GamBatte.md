@@ -1,6 +1,6 @@
 # Custom Palettes
 
-This tutorial will help you install custom palettes for the **GamBatte** emulator. You can download [here](https://www.dropbox.com/s/vxkl8n6658tnkq6/2TMAU5_Custom_Palettes_for_Gambatte.zip?dl=0).
+This tutorial will help you install custom palettes for the **GamBatte** emulator. You can download [here](https://github.com/retrofw/gambatte/releases/download/latest/gambatte_palettes.zip).
 
 ![gambatte-palletes](https://user-images.githubusercontent.com/16083854/58358038-30547880-7e4b-11e9-8e00-0b8f4daf6114.png)
 
