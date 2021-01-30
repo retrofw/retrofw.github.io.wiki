@@ -60,7 +60,6 @@ Download | System | Dev / Port by
 :------:|:------|:------:
 [beebm](https://github.com/Poligraf/beebem-rg350/releases/tag/2) | BBC Micro| [@jeremyrayner ](https://github.com/jeremyrayner/beebem-rg350)
 [colem](https://github.com/retrofw/colem/releases/latest/download/colem.opk) | ColecoVision | [@pingflood](https://github.com/retrofw/colem)
-[colem](https://github.com/retrofw/colem/releases/latest/download/colem.opk) | ColecoVision | [@pingflood](https://github.com/retrofw/colem)
 [daphne](https://github.com/Poligraf/daphneretrofw/releases/download/1/Daphne.opk) | Daphne (beta version) | [@Poligraf](https://github.com/Poligraf/daphneretrofw) 
 [dingux-2600](https://github.com/retrofw/dingux-2600/releases/latest/download/dingux-2600.opk) | Atari 2600 | [@pingflood](https://github.com/retrofw/dingux-2600) 
 [dingux-atari](https://github.com/retrofw/dingux-atari/releases/latest/download/dingux-atari.opk) | Atari 800 | [@pingflood](https://github.com/retrofw/dingux-atari) 
