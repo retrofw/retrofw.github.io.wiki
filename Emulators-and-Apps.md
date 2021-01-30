@@ -90,7 +90,7 @@ Download | System | Dev / Port by
 [regba](https://github.com/retrofw/regba/releases/latest/download/regba.opk) | Game Boy Advance ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@pingflood](https://github.com/retrofw/regba) 
 [scummvm](https://github.com/jbanes/scummvm/releases/tag/2.1.0-RetroFW-RC5) | ScummVM | [@jbanes](https://github.com/jbanes/scummvm) 
 [sms_sdl](https://gameblabla.nl/files/ipk/retrofw/smsplus_retrofw.opk) | Master System / Game Gear | [@gameblabla](https://github.com/gameblabla) 
-[fuse](https://github.com/plrguez/fuse-od/releases) | ZX Spectrum | [@plrguez](https://github.com/plrguez/fuse-od)
+[fuse](https://github.com/plrguez/fuse-od/releases) | ZX Spectrum `(preferred)` | [@plrguez](https://github.com/plrguez/fuse-od)
 [speccy](https://github.com/retrofw/speccy/releases/download/latest/speccy.ipk) | ZX Spectrum | [@pingflood](https://github.com/retrofw/speccy) 
 [temper](https://github.com/jbanes/temper/releases/latest/) | PC-Engine ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@jbanes](https://github.com/jbanes/temper) 
 [uae4all](https://github.com/retrofw/uae4all/releases/download/latest/uae4all.ipk) | Amiga | [@pingflood](https://github.com/retrofw/uae4all) 
@@ -115,7 +115,7 @@ Download | Title | Dev / Port by
 [chocolate-doom](https://github.com/retrofw/chocolate-doom/releases/download/latest/chocolate-doom.ipk) | Chocolate Doom | [@gameblabla](https://github.com/gameblabla) 
 [Circuit Dude](http://www.crait.net/download.php?file=CircuitDudeOPK.zip) | <details><summary>Circuit Dude</summary>![Circuit Dude](http://crait.net/i/CircuitDudeBB2.png)</details> | [@crait](http://crait.net/)
 [clue-1994](https://github.com/Poligraf/the-clue_retrofw/releases/download/1/clue.opk) | <details><summary>The Clue!</summary>![clue-1994](https://upload.wikimedia.org/wikipedia/en/7/7b/TheClue-HollandStreet.PNG)</details> | [@Poligraf](https://github.com/Poligraf/the-clue_retrofw)
-[omnispeak](https://github.com/Poligraf/omnispeak_retrofw/releases/tag/1) | <details><summary>Commander Keen 4-6 (Faithful to original games)</summary>![omnispeak](https://davidgow.net/images/omnispeak-4.png)</details> | [@Poligraf](https://github.com/Poligraf/omnispeak_retrofw)
+[omnispeak](https://github.com/Poligraf/omnispeak_retrofw/releases/tag/1) | <details><summary>Commander Keen 4-6 (Faithful to original games) `(preferred)`</summary>![omnispeak](https://davidgow.net/images/omnispeak-4.png)</details> | [@Poligraf](https://github.com/Poligraf/omnispeak_retrofw)
 [commander-genius](https://github.com/Poligraf/Commander-Genius_retrofw/releases/download/1.8.3/cg.opk) | <details><summary>Commander Keen 1-6 (Enhanced version with modern tweaks)</summary>![commander-genius](http://clonekeenplus.sourceforge.net/img/keendark.jpg)</details> | [@Poligraf](https://github.com/Poligraf/Commander-Genius_retrofw)
 [coppergreen](https://github.com/retrofw/retrofw.github.io/releases/download/repack/coppergreen.opk) | <details><summary>Coppergreen</summary>![coppergreen](https://cdn.discordapp.com/attachments/498186370821521408/753105196980109432/unknown.png)</details> | xturrican
 [czdoom](https://github.com/scooterpsu/czdoom/releases/download/latest/czdoom.opk) | CZDoom | [@scooterpsu](https://github.com/scooterpsu/czdoom) 
