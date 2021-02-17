@@ -95,7 +95,7 @@ Download | System | Dev / Port by
 [speccy](https://github.com/retrofw/speccy/releases/download/latest/speccy.ipk) | ZX Spectrum | [@pingflood](https://github.com/retrofw/speccy) 
 [temper](https://github.com/jbanes/temper/releases/latest/) | PC-Engine ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@jbanes](https://github.com/jbanes/temper) 
 [uae4all](https://github.com/retrofw/uae4all/releases/download/latest/uae4all.ipk) | Amiga | [@pingflood](https://github.com/retrofw/uae4all) 
-[vice](https://github.com/Poligraf/vice-retrofw/releases/tag/1) | Commodore 64 `updated 15/02/2021` | [@gameblabla](https://github.com/gameblabla) 
+[vice](https://github.com/Poligraf/vice-retrofw/releases/tag/2) | Commodore 64 `updated 15/02/2021` | [@gameblabla](https://github.com/gameblabla) 
 [potator](https://github.com/turtleletortue/potator/releases/latest/download/potator.opk) | Watara Supervision | [@turtleletortue](https://github.com/turtleletortue/potator)
 [xmame 2.0 (alpha)](https://www.dropbox.com/s/ohbvfkp31s8rm4w/xmame_2.0_alpha.opk?dl=0) | Arcade | [@slaanesh](https://github.com/slaanesh-dev)
 
