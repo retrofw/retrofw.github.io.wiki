@@ -44,6 +44,7 @@ Download | Description | Dev / Port by
 [lgpt](https://github.com/retrofw/lgpt/releases/download/latest/lgpt.ipk) | LittleGPTracker | [@gameblabla](https://github.com/gameblabla) 
 [o2xiv](https://github.com/scooterpsu/o2xiv/releases) | o2xiv -  Image Viewer | [@scooterpsu](https://github.com/scooterpsu) 
 [BittCalc](https://github.com/szymor/bittboy-calc/releases/download/v0.1-retrofw/calc.opk) | BittCalc -  Calculator | [@szymor](https://github.com/szymor) 
+[GMU](https://github.com/JORGETECH/gmu/releases/download/v0.10.1-retrofw-opk/gmu-retrofw.opk) | <details><summary>GMU Music Player</summary>![GMU](https://user-images.githubusercontent.com/14333377/108400442-7b1b4400-721b-11eb-8d7a-f5b6510f775f.png)</details> | [@JORGETECH](https://github.com/JORGETECH/gmu)
 
 ### Tools
 
@@ -165,6 +166,7 @@ Download | Title | Dev / Port by
 [Slitherlink](https://github.com/glebm/od-slitherlink/releases/latest/download/slitherlink-retrofw.opk) | <details><summary>Slitherlink</summary>![Slitherlink](https://user-images.githubusercontent.com/216339/78387246-e7c32b00-75d6-11ea-9e8e-196cddf4697d.png)</details> | [@glebm](https://github.com/glebm/od-slitherlink)
 [sop](https://github.com/Poligraf/sopwidth_retrofw/releases/download/1/sopwith.opk) | <details><summary>Sopwith (1984)</summary>![sop](https://upload.wikimedia.org/wikipedia/commons/9/97/Sopwith-screenshot.png)</details> | [@Poligraf](https://github.com/Poligraf/sopwidth_retrofw)
 [smw](https://github.com/retrofw/smw/releases/latest/download/smw.opk) | <details><summary>Super Mario War</summary>![smw](https://user-images.githubusercontent.com/348516/72736484-8fa28e00-3b7c-11ea-99a0-6ec407a44967.png)</details> | [@pingflood](https://github.com/retrofw/smw)
+[supertux](https://github.com/JORGETECH/supertux-retrofw/releases/download/v0.1.3-retrofw-opk/supertux-retrofw.opk) | <details><summary>Supertux (Mario-like platformer)</summary>![supertux](https://user-images.githubusercontent.com/14333377/108400377-6b9bfb00-721b-11eb-938c-c7d801b0a9e1.png)</details> | [@JORGETECH](https://github.com/JORGETECH/supertux-retrofw)
 [syobon](https://github.com/retrofw/retrofw.github.io/releases/download/repack/syobon.opk) | <details><summary>Syobon Action (Cat Mario)</summary>![syobon](https://cdn.discordapp.com/attachments/498186370821521408/753475517809819748/unknown.png)</details> | [seagal](https://boards.dingoonity.org/gcw-releases/syobon-action-rc2/)
 [methane](https://github.com/szymor/methane-sdl/releases/download/1.4.8-retrofw/methane.opk) | <details><summary>Super Methane Brothers</summary>![methane](https://upload.wikimedia.org/wikipedia/en/4/4b/Super_Methane_Bros_sm.png)</details> | [@szymor ](https://github.com/szymor/methane-sdl) 
 [spout](https://github.com/retrofw/spout/releases/latest/download/spout.opk) | <details><summary>Spout</summary>![spout](https://user-images.githubusercontent.com/348516/72748154-385ce780-3b95-11ea-815d-122d44f04613.png)</details> | [@pingflood](https://github.com/retrofw/spout) 
