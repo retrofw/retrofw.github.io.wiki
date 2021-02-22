@@ -91,7 +91,7 @@ Download | System | Dev / Port by
 [race-od](https://github.com/retrofw/race-od/releases/latest/download/race-od.opk) | Neo Geo Pocket | [@pingflood](https://github.com/retrofw/race-od) 
 [regba](https://github.com/retrofw/regba/releases/latest/download/regba.opk) | Game Boy Advance ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@pingflood](https://github.com/retrofw/regba) 
 [scummvm](https://github.com/jbanes/scummvm/releases/tag/2.1.0-RetroFW-RC5) | ScummVM | [@jbanes](https://github.com/jbanes/scummvm) 
-[sms_sdl](https://github.com/Poligraf/gbb_backup/blob/main/smsplus_retrofw.opk) | Master System / Game Gear | [@gameblabla](https://github.com/gameblabla) 
+[sms_sdl](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/retrofw/smsplus_retrofw.opk) | Master System / Game Gear | [@gameblabla](https://github.com/gameblabla) 
 [fuse](https://github.com/plrguez/fuse-od/releases) | ZX Spectrum `(preferred)` | [@plrguez](https://github.com/plrguez/fuse-od)
 [speccy](https://github.com/retrofw/speccy/releases/download/latest/speccy.ipk) | ZX Spectrum | [@pingflood](https://github.com/retrofw/speccy) 
 [temper](https://github.com/jbanes/temper/releases/latest/) | PC-Engine ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@jbanes](https://github.com/jbanes/temper) 
