@@ -63,7 +63,7 @@ The following list is a curated catalog of **OPK** and **IPK** _(Install Package
 | :----------------------------------------------------------: | :----------------------------------------------------------- | :----------------------------------------------------------: |
 | [beebm](https://github.com/Poligraf/beebem-rg350/releases/tag/2) | BBC Micro `updated 13/02/2021`                               | [@jeremyrayner ](https://github.com/jeremyrayner/beebem-rg350) |
 | [colem](https://github.com/retrofw/colem/releases/latest/download/colem.opk) | ColecoVision                                                 |        [@pingflood](https://github.com/retrofw/colem)        |
-| [atarist](https://github.com/Poligraf/atarist-retrofw/releases/tag/1) | Atari ST `updated 22/02/2021`                                |   [@Poligraf](https://github.com/Poligraf/atarist-retrofw)   |
+| [DCaSTaway](https://github.com/Poligraf/atarist-retrofw/releases/tag/1) | Atari ST `updated 22/02/2021`                                |   [@Poligraf](https://github.com/Poligraf/atarist-retrofw)   |
 | [daphne](https://github.com/Poligraf/daphneretrofw/releases/download/1/Daphne.opk) | Daphne (beta version)                                        |    [@Poligraf](https://github.com/Poligraf/daphneretrofw)    |
 | [dingux-2600](https://github.com/retrofw/dingux-2600/releases/latest/download/dingux-2600.opk) | Atari 2600                                                   |     [@pingflood](https://github.com/retrofw/dingux-2600)     |
 | [dingux-atari](https://github.com/retrofw/dingux-atari/releases/latest/download/dingux-atari.opk) | Atari 800                                                    |    [@pingflood](https://github.com/retrofw/dingux-atari)     |
