@@ -105,6 +105,7 @@ Download | System | Dev / Port by
 
 Download | Title | Dev / Port by
 :------:|:------|:------:
+[2048](https://codeberg.org/attachments/792fec25-62da-4410-b1cb-0d14ef670fc0) | <details><summary>2048</summary>![apricots](https://telegra.ph/file/1552f2722123d084e61eb.jpg)</details> | [@massivebox](https://codeberg.org/massivebox/retrofw-2048) 
 [abbaye](https://github.com/retrofw/abbaye/releases/download/latest/abbaye.ipk) | l'Abbaye des Morts | [@gameblabla](https://github.com/gameblabla) 
 [apricots](https://github.com/retrofw/apricots/releases/latest/download/apricots.opk) | <details><summary>Apricots</summary>![apricots](https://user-images.githubusercontent.com/348516/58485561-ace0a300-813a-11e9-97f5-3e6b3a2b86a8.png)</details> | [@pingflood](https://github.com/retrofw/apricots) 
 [arkanoid](https://github.com/retrofw/arkanoid/releases/latest/download/arkanoid.opk) | <details><summary>Arkanoid</summary>![arkanoid](https://user-images.githubusercontent.com/348516/72462603-2c95ad80-37b0-11ea-9d82-276c079b1a25.png)</details> | [@pingflood](https://github.com/retrofw/arkanoid) 
