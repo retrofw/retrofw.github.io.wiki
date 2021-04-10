@@ -99,7 +99,8 @@ Download | System | Dev / Port by
 [uae4all](https://github.com/retrofw/uae4all/releases/download/latest/uae4all.ipk) | Amiga | [@pingflood](https://github.com/retrofw/uae4all) 
 [vice](https://github.com/Poligraf/vice-retrofw/releases/tag/2) | Commodore 64 `updated 15/02/2021` | [@gameblabla](https://github.com/gameblabla) 
 [potator](https://github.com/turtleletortue/potator/releases/latest/download/potator.opk) | Watara Supervision | [@turtleletortue](https://github.com/turtleletortue/potator)
-[retroarch](https://github.com/Poligraf/retroarch-retrofwunofficial/releases) | Retroarch `(no cores by default)` | [@Poligraf](https://github.com/Poligraf/retroarch-retrofwunofficial)
+[Retro Arch](https://github.com/Poligraf/retroarch-retrofwunofficial/releases) | Retroarch `(no cores by default)` | [@Poligraf](https://github.com/Poligraf/retroarch-retrofwunofficial)
+[Retro Arch cores](https://github.com/Poligraf/retroarch_cores_retrofw) | Retroarch cores `Add to /home/retrofw/.retroarch/cores` or equivalent path | [@Poligraf](https://github.com/Poligraf/retroarch_cores_retrofw)
 [xmame 2.0 (alpha)](https://www.dropbox.com/s/ohbvfkp31s8rm4w/xmame_2.0_alpha.opk?dl=0) | Arcade | [@slaanesh](https://github.com/slaanesh-dev)
 
 ### Ports
