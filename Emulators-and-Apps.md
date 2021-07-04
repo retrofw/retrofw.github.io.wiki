@@ -96,6 +96,8 @@ Download | System | Dev / Port by
 [fuse](https://github.com/plrguez/fuse-od/releases) | ZX Spectrum `(preferred)` | [@plrguez](https://github.com/plrguez/fuse-od)
 [speccy](https://github.com/retrofw/speccy/releases/download/latest/speccy.ipk) | ZX Spectrum | [@pingflood](https://github.com/retrofw/speccy) 
 [temper](https://github.com/jbanes/temper/releases/latest/) | PC-Engine ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@jbanes](https://github.com/jbanes/temper) 
+[ti92](https://github.com/Poligraf/dingux-tis/releases/download/1/ti92.opk) | Texas Instruments 92 | [@Poligraf](https://github.com/Poligraf/dingux-tis)
+[ti99](https://github.com/Poligraf/dingux-tis/releases/download/1/ti99.opk) | Texas Instruments 99 | [@Poligraf](https://github.com/Poligraf/dingux-tis)
 [uae4all](https://github.com/retrofw/uae4all/releases/download/latest/uae4all.ipk) | Amiga | [@pingflood](https://github.com/retrofw/uae4all) 
 [vice](https://github.com/Poligraf/vice-retrofw/releases/tag/2) | Commodore 64 `updated 15/02/2021` | [@gameblabla](https://github.com/gameblabla) 
 [potator](https://github.com/turtleletortue/potator/releases/latest/download/potator.opk) | Watara Supervision | [@turtleletortue](https://github.com/turtleletortue/potator)
