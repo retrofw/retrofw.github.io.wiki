@@ -12,6 +12,7 @@ Make sure you download the appropriate release for your device. Here's a chart t
 | RS-97 v1.0 S           | Type 1A or Type 1B |
 | RS-97 v2.0             | Type 2A            |
 | RS-97 v2.1             | Type 2A or Type 2B |
+| RG_PLUS v1.x           | Type 2B            |
 | RS-97 v3.0             | Type 3B            |
 | RS-97 Plus (60Hz)      | Type 3B            |
 | RG-300 (Bright screen)      | Type 3B |
