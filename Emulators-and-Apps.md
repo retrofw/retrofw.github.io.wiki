@@ -51,6 +51,7 @@ Download | Description | Dev / Port by
 Download | Description | Dev / Port by
 :------:|:------|:------:
 [BattLog](https://github.com/retrofw/battlog/releases/latest/download/battlog.opk) | <details><summary>Log battery discharge profile</summary>![battlog](https://user-images.githubusercontent.com/348516/54378382-f3f3e780-4665-11e9-91d4-45d640d18893.png)</details> | [@pingflood](https://github.com/retrofw/battlog)
+[ComicTheme](https://github.com/Poligraf/retrofw-comictheme/releases/download/2/NewComicBook.tar.gz) | <details><summary>Comic book Gmenunx Theme</summary>![ComicTheme](https://static.wixstatic.com/media/a27d24_929dea658480426293ee05b47598305a~mv2.gif)</details> | [@Poligraf](https://github.com/Poligraf/retrofw-comictheme/)
 [IO Tester](https://github.com/retrofw/iotester/releases/download/initial/iotester.ipk) | Input/output tester for the RetroGame | [@pingflood](https://github.com/retrofw/iotester)
 [PixMassage](https://github.com/retrofw/pixmassage/releases/latest/download/pixmassage.opk) | <details><summary>Try to fix LCD stuck pixel</summary>![pixmassage](https://user-images.githubusercontent.com/348516/54378131-631d0c00-4665-11e9-86c2-ddc3880de5d2.png)</details> | [@pingflood](https://github.com/retrofw/pixmassage)
 [GPmark](https://github.com/retrofw/gpmark/releases/download/latest/gpmark.ipk) | Graphics benchmark | [@pingflood](https://github.com/retrofw/gpmark)
