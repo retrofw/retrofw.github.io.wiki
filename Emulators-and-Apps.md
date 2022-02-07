@@ -105,6 +105,7 @@ Download | System | Dev / Port by
 [scummvm](https://github.com/jbanes/scummvm/releases/tag/2.1.0-RetroFW-RC5) | ScummVM | [@jbanes](https://github.com/jbanes/scummvm) 
 [sms_sdl](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/retrofw/smsplus_retrofw.opk) | Master System / Game Gear | [@gameblabla](https://github.com/gameblabla) 
 [fuse](https://github.com/plrguez/fuse-od/releases) | ZX Spectrum `(preferred)` | [@plrguez](https://github.com/plrguez/fuse-od)
+[sid](https://github.com/Poligraf/retrofw_junk/releases/download/sid/sid.opk) | SID Music Player | [@Poligraf](https://github.com/Poligraf/retrofw_junk/releases/tag/sid) 
 [speccy](https://github.com/retrofw/speccy/releases/download/latest/speccy.ipk) | ZX Spectrum | [@pingflood](https://github.com/retrofw/speccy) 
 [temper](https://github.com/jbanes/temper/releases/latest/) | PC-Engine ![RetroArcade Gamepad Support](https://github.com/retrofw/retrofw.github.io/blob/master/icons/gamepad/gamepad24px.png?raw=true) | [@jbanes](https://github.com/jbanes/temper) 
 [ti92](https://github.com/Poligraf/dingux-tis/releases/download/1/ti92.opk) | Texas Instruments 92 | [@Poligraf](https://github.com/Poligraf/dingux-tis)
