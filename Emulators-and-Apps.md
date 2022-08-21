@@ -1,6 +1,6 @@
 <h2> Retrofw v2.3 is out </h2>
 
-### [2022-08-18: RetroFW v2.3][(https://github.com/retrofw/retrofw.github.io/releases/tag/2.3_rc2](https://github.com/retrofw/retrofw.github.io/releases/tag/2.3_rc2))
+### [2022-08-18: RetroFW v2.3][(https://github.com/retrofw/retrofw.github.io/releases/tag/v2.3](https://github.com/retrofw/retrofw.github.io/releases/tag/v2.3))
 
 [Buildroot 2.3] [(https://github.com/retrofw/buildroot-retrofw-2.3/tree/2021.11.x](https://github.com/retrofw/buildroot-retrofw-2.3/tree/2021.11.x))
 
