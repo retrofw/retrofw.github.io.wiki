@@ -1,6 +1,8 @@
-<h2> Retrofw v2.3 Release Candidate 2 is out </h2>
+<h2> Retrofw v2.3 is out </h2>
 
-### [2022-01-11: RetroFW v2.3 Release Candidate 2](https://github.com/retrofw/retrofw.github.io/releases/tag/2.3_rc2)
+### [2022-08-18: RetroFW v2.3][(https://github.com/retrofw/retrofw.github.io/releases/tag/2.3_rc2](https://github.com/retrofw/retrofw.github.io/releases/tag/2.3_rc2))
+
+[Buildroot 2.3] [(https://github.com/retrofw/buildroot-retrofw-2.3/tree/2021.11.x](https://github.com/retrofw/buildroot-retrofw-2.3/tree/2021.11.x))
 
 ### Join our <a href="https://discord.gg/CX67MCH" rel="nofollow"><strong>Discord</strong> chat server</a> for more support
 
