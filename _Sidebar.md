@@ -28,6 +28,7 @@
 
 **Devices**
 * [[RetroArcade Mini]] (RS07)
+* [[RG300]]
 
 **Themes**
 * [[Fontixel]]
